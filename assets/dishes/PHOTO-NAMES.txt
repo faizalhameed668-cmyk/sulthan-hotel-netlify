@@ -1,0 +1,67 @@
+Put your own food photos in an 'assets/dishes' folder next to index.html.
+Name each file exactly as below (.jpg, .png or .webp). Square or 4:3 photos look best.
+
+== Dosa ==
+Normal Dosa                                   -> normal-dosa.jpg
+Ghee Dosa                                     -> ghee-dosa.jpg
+Podi Dosa                                     -> podi-dosa.jpg
+Special Dosa                                  -> special-dosa.jpg
+Egg Dosa                                      -> egg-dosa.jpg
+Chicken Dosa                                  -> chicken-dosa.jpg
+Mutton Dosa                                   -> mutton-dosa.jpg
+
+== Parotta ==
+Parotta                                       -> parotta.jpg
+Ceylon Parotta                                -> ceylon-parotta.jpg
+Chicken Ceylon Parotta                        -> chicken-ceylon-parotta.jpg
+Elaiparotta                                   -> elaiparotta.jpg
+Chilli Parotta                                -> chilli-parotta.jpg
+Veg Chu Parotta                               -> veg-chu-parotta.jpg
+Mutta Parotta                                 -> mutta-parotta.jpg
+Chicken Mutta Parotta                         -> chicken-mutta-parotta.jpg
+
+== Rice & Noodles ==
+Chicken Fried Rice                            -> chicken-fried-rice.jpg
+Chicken Biryani                               -> chicken-biryani.jpg
+Mutton Biryani                                -> mutton-biryani.jpg
+Veg Fried Rice                                -> veg-fried-rice.jpg
+Veg Noodles                                   -> veg-noodles.jpg
+Chicken Noodles                               -> chicken-noodles.jpg
+Chicken Schezwan Rice                         -> chicken-schezwan-rice.jpg
+Chicken Schezwan Noodles                      -> chicken-schezwan-noodles.jpg
+Chicken Manchurian Rice                       -> chicken-manchurian-rice.jpg
+Chicken Manchurian Noodles                    -> chicken-manchurian-noodles.jpg
+Mushroom Schezwan Fried Rice                  -> mushroom-schezwan-fried-rice.jpg
+Mushroom Garlic Fried Rice                    -> mushroom-garlic-fried-rice.jpg
+Paneer Rice                                   -> paneer-rice.jpg
+
+== Meals ==
+Veg Meal                                      -> veg-meal.jpg
+Non-Veg Meals                                 -> non-veg-meals.jpg
+
+== Starters & Gravies ==
+Paneer 65                                     -> paneer-65.jpg
+Chicken 65                                    -> chicken-65.jpg
+Chicken 65 Gravy                              -> chicken-65-gravy.jpg
+Gobi 65                                       -> gobi-65.jpg
+Mushroom 65                                   -> mushroom-65.jpg
+Chicken Manchurian                            -> chicken-manchurian.jpg
+Chicken Manchurian Gravy                      -> chicken-manchurian-gravy.jpg
+Mushroom Manchurian Gravy/Dry                 -> mushroom-manchurian-gravy-dry.jpg
+Chicken Leg Piece                             -> chicken-leg-piece.jpg
+Chicken Leg Piece Gravy                       -> chicken-leg-piece-gravy.jpg
+Chicken Leg Piece Roast                       -> chicken-leg-piece-roast.jpg
+Chicken Lollipop (4 Pieces)                   -> chicken-lollipop-4-pieces.jpg
+Chicken Crispy                                -> chicken-crispy.jpg
+Dragon Chicken with Cashew Nuts               -> dragon-chicken-with-cashew-nuts.jpg
+Boneless Chicken (100g)                       -> boneless-chicken-100g.jpg
+Boneless Chicken Lemon Chilli                 -> boneless-chicken-lemon-chilli.jpg
+Chettinad Chilli Chicken Gravy                -> chettinad-chilli-chicken-gravy.jpg
+Paneer Butter Masala                          -> paneer-butter-masala.jpg
+Mutton Roast                                  -> mutton-roast.jpg
+Mutton Sukka Gravy                            -> mutton-sukka-gravy.jpg
+
+== Combos ==
+2 Parotta + 100g Boneless Chicken             -> 2-parotta-100g-boneless-chicken.jpg
+Chicken Combo Biryani Rice (Serves 2–3)       -> chicken-combo-biryani-rice-serves-2-3.jpg
+Mutton Combo Biryani Rice (Serves 2–3)        -> mutton-combo-biryani-rice-serves-2-3.jpg

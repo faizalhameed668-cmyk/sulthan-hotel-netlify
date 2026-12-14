@@ -1,0 +1,2097 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F2B705">
+  <title>Sulthan Hotel | Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+  <meta name="description" content="Sulthan Hotel, BB Kulam, Madurai — parotta, dosa, biryani and Indo-Chinese favourites. View the menu and order on WhatsApp.">
+  <!-- Link preview (WhatsApp, Facebook, etc.). Replace YOUR-SITE.com with your real web address; these must be full URLs. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sulthan Hotel">
+  <meta property="og:title" content="Sulthan Hotel | Menu">
+  <meta property="og:description" content="Madurai, on a plate. Parotta, dosa, biryani and Indo-Chinese favourites — order on WhatsApp.">
+  <meta property="og:url" content="https://YOUR-SITE.com/">
+  <meta property="og:image" content="https://YOUR-SITE.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sulthan Hotel — Indian & Chinese Restaurant, BB Kulam, Madurai">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://YOUR-SITE.com/assets/og-image.png">
+  <style>
+    :root {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #293947;
+      background: #fff;
+      font-synthesis: none;
+      --forest: #245f89;
+      --forest-deep: #123653;
+      --line: #dbe7f0;
+      --muted: #718091;
+      --gold: #dfc176;
+      --terracotta: #9c523c;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      height: 100vh;
+      overflow: hidden;
+      display: grid;
+      place-items: start center;
+      margin: 0;
+      padding: 22px;
+      background: #fff;
+    }
+    .menu-shell {
+      width: min(100%, 1080px);
+      height: min(940px, calc(100vh - 44px));
+      min-height: 400px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid #e8edf1;
+      border-radius: 22px;
+      background: #fff;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 60px rgba(35, 67, 91, .1);
+    }
+    .topbar {
+      flex: 0 0 auto;
+      min-height: 88px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 30px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, .97);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: transparent;
+    }
+    .brand-mark svg { width: 48px; height: 48px; }
+    .brand-title { margin: 0; color: #173e5d; font-family: Georgia, serif; font-size: 19px; font-weight: 600; letter-spacing: .3px; }
+    .brand-subtitle { margin: 4px 0 0; color: var(--muted); font-size: 10px; }
+    .menu-content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 28px clamp(18px, 4vw, 42px) 36px;
+    }
+    .menu-intro {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      margin: 0 0 20px;
+      overflow: hidden;
+      isolation: isolate;
+      border: 1px solid #d5e4ef;
+      border-radius: 18px;
+      background: #fff;
+      box-shadow: 0 12px 30px rgba(36, 82, 116, .1);
+    }
+    .menu-intro::after {
+      display: none;
+    }
+    .menu-photo { position: relative; width: 100%; height: clamp(190px, 35vw, 300px); overflow: hidden; background: linear-gradient(135deg, var(--forest), #b8d5e8); }
+    .menu-hero-image { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 56%; filter: saturate(1.24) contrast(1.05); transition: transform .6s ease; }
+    .menu-photo:hover .menu-hero-image { transform: scale(1.035); }
+    .photo-badge { position: absolute; left: 15px; bottom: 15px; display: flex; align-items: center; gap: 7px; padding: 8px 11px; border: 1px solid rgba(255, 255, 255, .9); border-radius: 9px; background: rgba(255, 255, 255, .96); color: #173e5d; box-shadow: 0 5px 16px rgba(20, 54, 80, .2); }
+    .photo-badge svg { width: 21px; height: 21px; flex: 0 0 21px; fill: none; stroke: var(--gold); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.4; }
+    .photo-badge-copy { display: grid; gap: 2px; }
+    .photo-badge-copy strong { font-family: Georgia, serif; font-size: 11px; letter-spacing: 1px; }
+    .photo-badge-copy small { color: #5e7588; font-size: 7px; font-weight: 700; letter-spacing: 1.2px; }
+    .menu-hero-copy { align-self: stretch; width: auto; padding: 30px clamp(20px, 4vw, 40px); }
+    .menu-kicker { display: inline-flex; align-items: center; gap: 7px; padding: 6px 10px; border: 1px solid #d5e5f0; border-radius: 999px; background: #f7fbfe; color: #315f80; font-size: 9px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+    .menu-kicker span { color: #b58b3d; }
+    .menu-tamil-tagline { margin: 11px 0 0; color: #527997; font-family: Georgia, serif; font-size: 13px; letter-spacing: .3px; }
+    .menu-intro h2 { margin: 13px 0 9px; color: var(--forest-deep); font-family: Georgia, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 500; letter-spacing: -.8px; line-height: 1.04; text-wrap: balance; }
+    .menu-note { max-width: 360px; margin: 0; color: #617488; font-size: 12px; line-height: 1.65; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+    .hero-button { display: inline-flex; min-height: 40px; align-items: center; justify-content: center; gap: 8px; padding: 0 16px; border: 1px solid #d5e8f5; border-radius: 999px; background: #d5e8f5; color: #123653; cursor: pointer; font: inherit; font-size: 11px; font-weight: 700; text-decoration: none; transition: transform .18s ease, background .18s ease, box-shadow .18s ease; }
+    .hero-button:hover { transform: translateY(-2px); background: #fff; box-shadow: 0 6px 15px rgba(0, 0, 0, .18); }
+    .hero-button.secondary { border-color: #b7cde0; background: #fff; color: var(--forest); }
+    .hero-button.secondary:hover { background: #f4f9fc; }
+    .hero-contact-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 13px; }
+    .hero-contact-actions a { color: #315f80; font-size: 10px; font-weight: 700; text-decoration: none; }
+    .hero-contact-actions a:hover { text-decoration: underline; }
+    .menu-groups {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .menu-group {
+      min-width: 0;
+      border: 1px solid #dce8f1;
+      padding: 17px;
+      background: rgba(255, 255, 255, .97);
+      box-shadow: 0 5px 16px rgba(44, 91, 126, .05);
+    }
+    .menu-group h3 {
+      margin: 0 0 12px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--line);
+      color: #416d8a;
+      font-family: Georgia, serif;
+      font-size: 16px;
+      font-weight: 400;
+    }
+    .menu-items {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+    .menu-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #e2ebf2;
+      border-radius: 9px;
+      background: #fff;
+      color: #43515e;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .menu-price { flex: 0 0 auto; color: var(--forest); font-size: 11px; white-space: nowrap; }
+    .combo-item {
+      border-color: #d7c79d;
+      background: #fbf7eb;
+      color: #69552b;
+    }
+    .menu-toolbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto auto auto;
+      gap: 10px;
+      align-items: center;
+      margin: 0 0 18px;
+    }
+    .search-wrap { position: relative; }
+    .search-wrap input,
+    .reservation-form input,
+    .reservation-form select,
+    .review-form input,
+    .review-form textarea {
+      width: 100%;
+      border: 1px solid #dde3da;
+      border-radius: 8px;
+      background: #fff;
+      color: #293947;
+      font: inherit;
+      outline: none;
+    }
+    .search-wrap input { height: 42px; padding: 0 12px; }
+    .search-wrap input:focus,
+    .reservation-form input:focus,
+    .reservation-form select:focus,
+    .review-form input:focus,
+    .review-form textarea:focus { border-color: #6f947d; box-shadow: 0 0 0 3px rgba(49, 90, 69, .09); }
+    .filter-bar {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      grid-column: 1 / -1;
+      padding: 2px 0;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .filter-button,
+    .outline-button,
+    .primary-button,
+    .quantity-button,
+    .availability-button,
+    .icon-close {
+      border: 0;
+      cursor: pointer;
+      font: inherit;
+    }
+    .filter-button {
+      flex: 0 0 auto;
+      padding: 8px 12px;
+      border: 1px solid #dfe4dc;
+      border-radius: 999px;
+      background: #fff;
+      color: #5d685f;
+      font-size: 11px;
+    }
+    .filter-button.active { border-color: var(--forest); background: var(--forest); color: #fff; box-shadow: 0 3px 9px rgba(45, 108, 152, .22); }
+    .outline-button,
+    .primary-button {
+      min-height: 42px;
+      padding: 0 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .outline-button { border: 1px solid #d5e2ed; background: #fff; color: var(--forest); }
+    .outline-button:hover { border-color: #9ebed4; background: #f0f7fc; }
+    .sold-out-toggle[aria-pressed="true"] { border-color: var(--forest); background: var(--forest); color: #fff; }
+    .primary-button { background: var(--forest); color: #fff; }
+    .menu-item { flex-wrap: wrap; }
+    .item-main { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
+    .dish-thumbnail {
+      position: relative;
+      width: 64px;
+      height: 64px;
+      flex: 0 0 64px;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(30, 70, 100, .16);
+      background: linear-gradient(135deg, var(--forest), #b8d5e8);
+      text-align: center;
+    }
+    .dish-thumbnail::before { content: attr(data-emoji); font-size: 26px; line-height: 64px; }
+    .dish-thumbnail img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .item-copy { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: 7px; min-width: 0; }
+    .steam {
+      position: absolute;
+      z-index: 2;
+      bottom: 48%;
+      width: 9px;
+      height: 19px;
+      border-right: 2px solid rgba(255, 255, 255, .95);
+      border-radius: 50%;
+      filter: drop-shadow(0 0 2px rgba(24, 30, 24, .72));
+      opacity: 0;
+      pointer-events: none;
+      animation: steam-rise 2.2s ease-out infinite;
+      will-change: transform, opacity;
+    }
+    .dish-thumbnail .steam { height: 18px; width: 8px; bottom: 4px; border-width: 2px; }
+    .steam-one { left: 28%; animation-delay: 0s; }
+    .steam-two { left: 49%; animation-delay: .65s; }
+    .steam-three { left: 70%; animation-delay: 1.3s; }
+    .item-badges { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+    .dish-badge,
+    .availability-badge {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 3px 7px;
+      font-size: 9px;
+      font-weight: 700;
+    }
+    .dish-badge.veg { border: 1px solid #73a07b; color: #477653; }
+    .dish-badge.nonveg { border: 1px solid #bd7a70; color: var(--terracotta); }
+    .availability-badge.available { background: #edf5ef; color: #477653; }
+    .availability-badge.sold-out { background: #f8ecea; color: #995446; }
+    .item-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+      margin-top: 7px;
+    }
+    .quantity-control { display: none; align-items: center; gap: 7px; }
+    .quantity-control.visible { display: flex; }
+    .quantity-button,
+    .availability-button {
+      min-width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      background: #eef1eb;
+      color: var(--forest);
+      font-weight: 700;
+    }
+    .availability-button { width: auto; padding: 0 9px; font-size: 9px; }
+    .menu-item.sold-out { opacity: .58; }
+    .menu-item.sold-out .add-button { display: none; }
+    .empty-state { grid-column: 1 / -1; text-align: center; padding: 30px; color: #81877f; }
+    .cart-count {
+      min-width: 18px;
+      height: 18px;
+      display: inline-grid;
+      place-items: center;
+      margin-left: 5px;
+      border-radius: 50%;
+      background: #dcebf6;
+      color: #24587d;
+      font-size: 10px;
+    }
+    .drawer,
+    .modal {
+      position: fixed;
+      z-index: 20;
+      background: rgba(28, 54, 74, .38);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .18s ease;
+    }
+    .drawer.open,
+    .modal.open { opacity: 1; pointer-events: auto; }
+    .drawer {
+      inset: 0 0 0 auto;
+      width: min(380px, 92vw);
+      background: #fff;
+      transform: translateX(100%);
+      transition: transform .18s ease;
+      padding: 20px;
+      box-shadow: -15px 0 50px rgba(28, 66, 94, .18);
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-backdrop { position: fixed; inset: 0; z-index: 19; background: rgba(28, 54, 74, .38); opacity: 0; pointer-events: none; }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .drawer-header,
+    .modal-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .drawer-header h3,
+    .modal-header h3 { margin: 0; color: var(--forest-deep); font-family: Georgia, serif; }
+    .cart-list { margin: 16px 0; max-height: calc(100vh - 210px); overflow-y: auto; }
+    .cart-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 0; border-bottom: 1px solid #edf0e9; font-size: 12px; }
+    .cart-row .quantity-control { display: flex; }
+    .cart-row-info { display: grid; gap: 2px; }
+    .cart-total { display: flex; justify-content: space-between; margin: 14px 0; font-weight: 700; }
+    .cart-checkout { width: 100%; }
+    .modal { inset: 0; display: grid; place-items: center; padding: 16px; }
+    .modal-card { width: min(460px, 100%); max-height: 90vh; overflow-y: auto; border-radius: 12px; background: #fff; padding: 20px; box-shadow: 0 20px 70px rgba(28, 66, 94, .22); }
+    .reservation-form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+    .order-form { grid-template-columns: 1fr; }
+    .order-form label { display: grid; gap: 6px; color: #606960; font-size: 11px; }
+    #delivery-address-label[hidden] { display: none; }
+    .order-form input,
+    .order-form select { height: 42px; padding: 0 10px; }
+    .order-help { margin: 12px 0 0; color: #68736a; font-size: 11px; line-height: 1.5; }
+    .order-result { display: grid; gap: 10px; margin-top: 16px; }
+    .order-result[hidden] { display: none; }
+    .order-result p { margin: 0; color: #606960; font-size: 12px; line-height: 1.5; }
+    .order-result textarea { width: 100%; min-height: 150px; padding: 10px; border: 1px solid #d6e4ef; border-radius: 8px; color: #293947; font: inherit; font-size: 12px; resize: vertical; }
+    .order-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .order-actions a { display: grid; place-items: center; text-align: center; text-decoration: none; }
+    .order-actions .primary-button { grid-column: 1 / -1; }
+    .reservation-form label { display: grid; gap: 6px; color: #606960; font-size: 11px; }
+    .reservation-form input,
+    .reservation-form select { height: 42px; padding: 0 10px; }
+    .reservation-form .full { grid-column: 1 / -1; }
+    .icon-close { background: transparent; color: #7b837d; font-size: 18px; }
+    .offer-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0 0 18px;
+      padding: 14px 18px;
+      border: 1px solid #c8ddeb;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: inset 4px 0 0 #7fb0d1, 0 7px 18px rgba(44, 91, 126, .06);
+      animation: rise-in .45s ease both;
+    }
+    .offer-banner strong { display: block; color: #285d80; font-family: Georgia, serif; font-size: 15px; }
+    .offer-banner p { margin: 4px 0 0; color: #637789; font-size: 11px; line-height: 1.5; }
+    .offer-sparkle { font-size: 24px; }
+    .menu-group { border-color: #e0e8ee; border-radius: 15px; background: #fff; transition: transform .2s ease, box-shadow .2s ease; animation: rise-in .35s ease both; }
+    .menu-group:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(35, 85, 121, .11); }
+    .category-photo {
+      position: relative;
+      height: 118px;
+      margin: -16px -16px 14px;
+      overflow: hidden;
+      border-radius: 10px 10px 0 0;
+      background: linear-gradient(135deg, var(--forest), #b8d5e8);
+    }
+    .category-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+    .menu-group:hover .category-photo img { transform: scale(1.05); }
+    .category-photo::after { position: absolute; inset: 0; content: ""; background: linear-gradient(0deg, rgba(28, 43, 32, .48), transparent 70%); }
+    .category-photo span { position: absolute; z-index: 1; bottom: 10px; left: 13px; color: #fff; font-family: Georgia, serif; font-size: 18px; text-shadow: 0 1px 5px #273a2c; }
+    .menu-item { border-color: #e2ebf2; border-radius: 11px; background: rgba(255, 255, 255, .9); transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease; }
+    .menu-item:hover { transform: translateY(-1px); border-color: #aac9df; box-shadow: 0 5px 13px rgba(45, 108, 152, .09); }
+    .item-main { align-items: center; }
+    .detail-button {
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--forest);
+      cursor: pointer;
+      font: inherit;
+      text-align: left;
+    }
+    .detail-button:hover { text-decoration: underline; }
+    .detail-modal .modal-card { width: min(520px, 100%); }
+    .detail-photo { position: relative; aspect-ratio: 4 / 3; max-height: 300px; overflow: hidden; border-radius: 9px; background: linear-gradient(135deg, var(--forest), #b8d5e8); }
+    .detail-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .detail-photo .steam { bottom: 24px; height: 40px; width: 16px; }
+    .detail-content { padding: 14px 2px 2px; }
+    .detail-content p { color: #687269; font-size: 13px; line-height: 1.6; }
+    .review-section,
+    .location-section {
+      margin-top: 24px;
+      padding: 22px;
+      border: 1px solid #dce8f1;
+      border-radius: 10px;
+      background: rgba(255,255,255,.94);
+      animation: rise-in .45s ease both;
+    }
+    .section-heading { margin: 0 0 6px; color: var(--forest-deep); font-family: Georgia, serif; font-size: 21px; font-weight: 400; }
+    .section-caption { margin: 0 0 14px; color: var(--muted); font-size: 11px; line-height: 1.55; }
+    .rating-summary { color: #8a7136; font-weight: 700; }
+    .review-form { display: grid; grid-template-columns: 1fr auto; gap: 9px; margin: 12px 0 16px; }
+    .review-form input,
+    .review-form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #d6e4ef;
+      border-radius: 7px;
+      color: #293947;
+      font: inherit;
+      font-size: 12px;
+    }
+    .review-form textarea { min-height: 70px; resize: vertical; grid-column: 1 / -1; }
+    .review-form .review-author { grid-column: 1; }
+    .star-picker { display: flex; align-items: center; gap: 2px; grid-column: 1 / -1; }
+    .star-picker label { color: #d3d4cd; cursor: pointer; font-size: 22px; }
+    .star-picker input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .star-picker label.selected { color: #bd9138; }
+    .review-list { display: grid; gap: 8px; }
+    .review-card { padding: 11px 12px; border-radius: 8px; background: #f7f8f4; }
+    .review-card strong { color: #425347; font-size: 12px; }
+    .review-stars { margin-left: 7px; color: #bd9138; font-size: 11px; }
+    .review-card p { margin: 5px 0 0; color: #687269; font-size: 12px; line-height: 1.5; }
+    .location-layout { display: grid; grid-template-columns: minmax(200px, .7fr) 1.3fr; gap: 16px; align-items: stretch; }
+    .location-details { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; }
+    .location-details p { margin: 0; color: #566258; font-size: 13px; line-height: 1.6; }
+    .location-details a { color: var(--forest); font-size: 12px; font-weight: 700; }
+    .map-frame { width: 100%; min-height: 230px; border: 0; border-radius: 8px; }
+    .chatbot { position: fixed; z-index: 18; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; font-family: Arial, sans-serif; }
+    .chat-toggle { min-height: 46px; padding: 0 16px; border: 1px solid rgba(255, 255, 255, .72); border-radius: 999px; background: var(--forest); color: #fff; box-shadow: 0 7px 20px rgba(28, 66, 94, .22); cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; }
+    .chat-panel { display: grid; grid-template-rows: auto minmax(150px, 1fr) auto auto; width: min(360px, calc(100vw - 28px)); height: min(480px, 70vh); overflow: hidden; border: 1px solid #d6e4ef; border-radius: 13px; background: #fff; box-shadow: 0 12px 40px rgba(28, 66, 94, .18); }
+    .chat-panel[hidden] { display: none; }
+    .chat-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 13px 15px; background: var(--forest); color: #fff; }
+    .chat-header-copy { display: grid; gap: 3px; }
+    .chat-header-copy strong { font-family: Georgia, serif; font-size: 15px; }
+    .chat-header-copy span { color: #e2eff7; font-size: 10px; }
+    .chat-close { border: 0; background: transparent; color: #fff; cursor: pointer; font-size: 20px; }
+    .chat-messages { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; overflow-y: auto; padding: 13px; background: #f5f9fc; }
+    .chat-message { max-width: 90%; padding: 9px 11px; border-radius: 10px; background: #e8f1f7; color: #344b5c; font-size: 12px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+    .chat-message p { margin: 0; }
+    .chat-message.user { align-self: flex-end; background: var(--forest); color: #fff; }
+    .chat-action { display: inline-block; margin-top: 6px; color: var(--forest); font-weight: 700; }
+    .chat-message button.chat-action { padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; text-align: left; }
+    .chat-quick-prompts { display: flex; gap: 6px; overflow-x: auto; padding: 8px 10px 2px; }
+    .chat-quick-prompts button { flex: 0 0 auto; padding: 6px 9px; border: 1px solid #d6e4ef; border-radius: 999px; background: #fff; color: var(--forest); cursor: pointer; font: inherit; font-size: 10px; }
+    .chat-form { display: grid; grid-template-columns: 1fr auto; gap: 7px; padding: 9px 10px 11px; }
+    .chat-form input { min-width: 0; height: 40px; padding: 0 10px; border: 1px solid #d6e4ef; border-radius: 8px; color: #293947; font: inherit; font-size: 12px; }
+    .chat-form input:focus { outline: 2px solid rgba(49, 90, 69, .2); border-color: #6f947d; }
+    .chat-form button { min-height: 40px; padding: 0 12px; }
+    .staff-card .staff-badge { display: inline-block; margin-bottom: 8px; padding: 4px 9px; border-radius: 999px; background: #fbf7eb; color: #69552b; font-size: 10px; font-weight: 700; letter-spacing: .8px; }
+    .staff-lines { display: grid; gap: 6px; margin: 14px 0; padding: 12px; border: 1px solid #e2ebf2; border-radius: 9px; background: #f7fbfe; font-size: 12px; line-height: 1.5; }
+    .staff-lines .row { display: flex; justify-content: space-between; gap: 10px; }
+    .staff-lines .total { padding-top: 6px; border-top: 1px solid var(--line); font-weight: 700; }
+    .staff-field { display: grid; gap: 6px; margin-bottom: 10px; color: #606960; font-size: 11px; }
+    .staff-field select { height: 42px; padding: 0 10px; border: 1px solid #dde3da; border-radius: 8px; background: #fff; font: inherit; }
+    .staff-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+    .staff-accept { background: #2e7d4f; }
+    .staff-decline { border-color: #d9a39a; color: #a4483a; }
+    .staff-decline:hover { border-color: #a4483a; background: #fbefed; }
+    .share-toast { position: fixed; z-index: 50; right: 18px; bottom: 18px; padding: 10px 14px; border-radius: 8px; background: #173e5d; color: #fff; font-size: 12px; opacity: 0; transform: translateY(8px); transition: .2s ease; pointer-events: none; }
+    .share-toast.visible { opacity: 1; transform: translateY(0); }
+    @keyframes rise-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes steam-rise {
+      0% { transform: translateY(0) scale(.75) rotate(-12deg); opacity: 0; }
+      15% { opacity: .8; }
+      60% { transform: translateY(-18px) scale(1.1) rotate(10deg); opacity: .55; }
+      100% { transform: translateY(-42px) scale(.8) rotate(-8deg); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      .steam { animation-duration: 2.2s !important; animation-iteration-count: infinite !important; }
+    }
+    @media (max-width: 760px) {
+      .menu-toolbar { grid-template-columns: minmax(0, 1fr) auto auto; }
+      .menu-toolbar .reservation-button { display: none; }
+      .menu-toolbar .sold-out-toggle { grid-column: 1 / -1; }
+      .menu-hero-copy { padding: 22px 17px; }
+      .menu-intro h2 { font-size: clamp(29px, 4vw, 36px); }
+      .menu-kicker { padding: 5px 8px; font-size: 8px; letter-spacing: 1px; }
+    }
+    @media (max-width: 560px) {
+      body { padding: 0; }
+      .menu-shell { width: 100%; height: 100vh; min-height: 0; border: 0; border-radius: 0; }
+      .topbar { min-height: 72px; padding: 10px 15px; }
+      .menu-content { padding: 22px 14px 28px; }
+      .menu-groups { grid-template-columns: 1fr; gap: 12px; }
+      .menu-toolbar { grid-template-columns: minmax(0, 1fr) auto auto; }
+      .filter-bar { grid-column: 1 / -1; }
+      .menu-intro { min-height: 0; border-radius: 16px; }
+      .menu-photo { height: 190px; }
+      .menu-hero-image { width: 100%; height: 100%; object-position: center 56%; }
+      .photo-badge { left: 10px; bottom: 10px; padding: 6px 9px; }
+      .menu-hero-copy { width: auto; padding: 20px; }
+      .menu-intro h2 { font-size: clamp(30px, 8vw, 38px); }
+      .menu-note { max-width: 300px; font-size: 11px; }
+      .hero-actions { margin-top: 13px; }
+      .hero-button { min-height: 36px; padding: 0 10px; font-size: 10px; }
+      .hero-contact-actions { gap: 12px; margin-top: 11px; }
+      .reservation-form { grid-template-columns: 1fr; }
+      .reservation-form .full { grid-column: 1; }
+      .location-layout { grid-template-columns: 1fr; }
+      .map-frame { min-height: 200px; }
+      .offer-banner { padding: 12px; }
+      .chatbot { right: 12px; bottom: 12px; }
+      .chat-panel { width: min(360px, calc(100vw - 24px)); height: min(480px, 68vh); }
+      .review-form { grid-template-columns: 1fr; }
+      .review-form .review-author { grid-column: 1; }
+      .review-form textarea,
+      .star-picker { grid-column: 1; }
+    }
+
+    /* ===== Madurai temple-board identity: kaavi stripes, turmeric, kumkum, banana-leaf green ===== */
+    :root {
+      --ink: #231815; --turmeric: #F2B705; --kumkum: #B3261E; --leaf: #1F5A2E; --tint: #FFF4CC;
+      --kaavi: repeating-linear-gradient(90deg, #B3261E 0 16px, #fff 16px 32px);
+      --display: "Rozha One", Georgia, serif;
+      --forest: #B3261E; --forest-deep: #231815; --line: #231815; --muted: #6b5a4a; --terracotta: #8a2a1c;
+      font-family: "Hind Madurai", "Segoe UI", Arial, sans-serif; color: var(--ink);
+    }
+    body { background-color: var(--leaf); background-image: radial-gradient(rgba(255,255,255,.2) 2px, transparent 2.5px); background-size: 26px 26px; }
+    .menu-shell { border: 3px solid var(--ink); border-radius: 6px; box-shadow: 10px 10px 0 var(--ink); backdrop-filter: none; }
+    .topbar { position: relative; padding-bottom: 24px; border-bottom: 0; background: var(--turmeric); }
+    .topbar::after { content: ""; position: absolute; inset: auto 0 0 0; height: 14px; border-top: 3px solid var(--ink); background: var(--kaavi); }
+    .brand-mark svg circle:nth-of-type(1) { fill: var(--kumkum); stroke: var(--ink); }
+    .brand-title, .menu-intro h2, .section-heading, .menu-group h3, .offer-banner strong, .drawer-header h3, .modal-header h3, .chat-header-copy strong { font-family: var(--display); font-weight: 400; letter-spacing: 0; }
+    .brand-title { color: var(--ink); font-size: 24px; }
+    .brand-subtitle { color: #4a3a12; font-size: 12px; }
+    .menu-intro { border: 3px solid var(--ink); border-radius: 6px; box-shadow: 6px 6px 0 var(--ink); }
+    .menu-photo { border-bottom: 3px solid var(--ink); }
+    .menu-hero-copy { position: relative; overflow: hidden; background: var(--turmeric); }
+    .menu-hero-copy > * { position: relative; z-index: 1; }
+    .menu-hero-copy::after { content: "மதுரை"; position: absolute; right: -8px; bottom: -30px; font-weight: 700; font-size: clamp(120px, 24vw, 210px); line-height: 1; color: transparent; -webkit-text-stroke: 2px rgba(35,24,21,.3); pointer-events: none; }
+    .menu-kicker { border-color: var(--ink); background: var(--ink); color: var(--turmeric); }
+    .menu-kicker span { color: #fff; }
+    .menu-tamil-tagline { color: var(--kumkum); font-family: inherit; font-size: 20px; font-weight: 700; }
+    .menu-intro h2 { color: var(--ink); font-size: clamp(42px, 7vw, 78px); line-height: 1; }
+    .menu-note { max-width: 440px; color: #3b2e12; font-size: 15px; line-height: 1.55; }
+    .hero-button { border: 2px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--turmeric); box-shadow: 3px 3px 0 #fff; font-size: 13px; }
+    .hero-button:hover { transform: translate(-1px, -1px); background: var(--ink); box-shadow: 5px 5px 0 var(--kumkum); }
+    .hero-button.secondary { background: #fff; color: var(--ink); }
+    .hero-button.secondary:hover { background: #fff; }
+    .hero-contact-actions a { color: var(--ink); font-size: 12px; text-decoration: underline; }
+    .menu-toolbar::before { content: ""; grid-column: 1 / -1; height: 12px; margin-bottom: 4px; border: 2px solid var(--ink); background: var(--kaavi); }
+    .search-wrap input { height: 44px; border: 2px solid var(--ink); border-radius: 4px; }
+    .search-wrap input:focus { border-color: var(--kumkum); box-shadow: 3px 3px 0 var(--turmeric); }
+    .outline-button { border: 2px solid var(--ink); border-radius: 4px; background: #fff; color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+    .outline-button:hover { border-color: var(--ink); background: var(--turmeric); transform: translate(-1px, -1px); }
+    .primary-button { border: 2px solid var(--ink); border-radius: 4px; background: var(--kumkum); color: #fff; }
+    .sold-out-toggle[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--turmeric); }
+    .filter-button { border: 2px solid var(--ink); border-radius: 4px; color: var(--ink); font-size: 12px; font-weight: 600; }
+    .filter-button.active { border-color: var(--ink); background: var(--turmeric); color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+    .cart-count { background: var(--turmeric); color: var(--ink); }
+    .offer-banner { border: 2px dashed var(--turmeric); border-radius: 4px; background: var(--kumkum); box-shadow: 0 0 0 3px var(--kumkum); animation: none; }
+    .offer-banner strong { color: var(--turmeric); font-size: 17px; }
+    .offer-banner p { color: #ffe9b0; font-size: 12px; }
+    .menu-group { border: 2px solid var(--ink); border-radius: 6px; box-shadow: 5px 5px 0 var(--leaf); animation: none; }
+    .menu-group:hover { transform: none; box-shadow: 5px 5px 0 var(--leaf); }
+    .menu-group h3 { padding-bottom: 6px; border-bottom: 4px double var(--ink); color: var(--kumkum); font-size: 20px; }
+    .category-photo { margin: -17px -17px 14px; border-bottom: 2px solid var(--ink); border-radius: 4px 4px 0 0; }
+    .category-photo span { font-family: var(--display); font-size: 20px; }
+    .menu-item { border: 1.5px solid var(--ink); border-radius: 4px; background: var(--tint); }
+    .menu-item:hover { transform: none; border-color: var(--ink); box-shadow: 3px 3px 0 var(--turmeric); }
+    .combo-item { background: #FBE0DC; color: var(--ink); }
+    .detail-button { color: var(--ink); font-size: 14px; font-weight: 600; }
+    .menu-price { padding: 2px 10px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--turmeric); color: var(--ink); font-size: 13px; font-weight: 700; }
+    .dish-thumbnail { border: 2px solid var(--ink); border-radius: 4px; box-shadow: none; background: linear-gradient(135deg, var(--turmeric), #f7d96b); }
+    .dish-badge, .availability-badge { border-radius: 3px; }
+    .dish-badge { display: inline-flex; align-items: center; gap: 5px; border-width: 1.5px; background: #fff; }
+    .dish-badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; }
+    .dish-badge.veg { border-color: #1f8f3a; color: #17692b; } .dish-badge.veg::before { background: #1f8f3a; }
+    .dish-badge.nonveg { border-color: #8a2a1c; color: #8a2a1c; } .dish-badge.nonveg::before { background: #8a2a1c; }
+    .review-section, .location-section { border: 2px solid var(--ink); border-radius: 6px; box-shadow: 5px 5px 0 var(--turmeric); animation: none; }
+    .section-heading { color: var(--ink); font-size: 26px; }
+    .rating-summary { color: var(--kumkum); }
+    .review-card { border-left: 4px solid var(--kumkum); border-radius: 0; background: var(--tint); }
+    .review-stars, .star-picker label.selected { color: var(--kumkum); }
+    .review-form input, .review-form textarea, .map-frame { border: 2px solid var(--ink); border-radius: 4px; }
+    .location-details a { color: var(--kumkum); }
+    .modal-card { border: 3px solid var(--ink); border-radius: 6px; box-shadow: 8px 8px 0 var(--ink); }
+    .drawer { border-left: 3px solid var(--ink); box-shadow: none; }
+    .drawer-header h3, .modal-header h3 { color: var(--ink); }
+    .chat-toggle { border: 2px solid var(--turmeric); border-radius: 4px; background: var(--ink); color: var(--turmeric); box-shadow: 4px 4px 0 var(--kumkum); }
+    .chat-panel { border: 2px solid var(--ink); border-radius: 6px; }
+    .chat-header { background: var(--ink); color: var(--turmeric); }
+    .chat-header-copy span { color: #f1dfa6; }
+    .chat-message.user { background: var(--kumkum); }
+    .staff-accept { background: var(--leaf); }
+    .menu-photo, .category-photo, .detail-photo { background: linear-gradient(135deg, var(--leaf), #f7d96b); }
+
+    .veg-chip { height: 36px; padding: 0 14px; border: 2px solid #1f8f3a; border-radius: 4px; background: #fff; color: #17692b; font: 600 12px inherit; font-family: inherit; cursor: pointer; }
+    .veg-chip::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 7px; border-radius: 50%; background: #1f8f3a; }
+    .veg-chip[aria-pressed="true"] { background: #1f8f3a; color: #fff; box-shadow: 3px 3px 0 var(--ink); }
+    .veg-chip[aria-pressed="true"]::before { background: #fff; }
+    .cart-bar { position: fixed; z-index: 15; left: 16px; bottom: 16px; right: 140px; max-width: 440px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; border: 2px solid var(--ink); border-radius: 6px; background: var(--kumkum); color: #fff; box-shadow: 4px 4px 0 var(--ink); font-family: inherit; text-align: left; cursor: pointer; }
+    .cart-bar[hidden] { display: none; }
+    .cart-bar span:first-child { display: grid; gap: 1px; }
+    .cart-bar strong { font-size: 15px; }
+    .cart-bar small { color: #ffe9b0; font-size: 11px; }
+    .cart-bar-go { padding: 6px 12px; border: 2px solid var(--ink); border-radius: 4px; background: var(--turmeric); color: var(--ink); font-size: 12px; font-weight: 700; white-space: nowrap; }
+    .cart-bar:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var(--ink); }
+    .cart-count.bump { animation: bump .35s ease-out; }
+    @keyframes bump { 40% { transform: scale(1.6); } }
+    @keyframes sign-in { from { clip-path: inset(0 100% 0 0); transform: translateX(-12px); } to { clip-path: inset(0 0 0 0); transform: none; } }
+    @keyframes stripe-wipe { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .topbar::after { transform-origin: left; animation: stripe-wipe .9s cubic-bezier(.2, .8, .2, 1) both; }
+    .menu-intro h2 { animation: sign-in 1s cubic-bezier(.2, .8, .2, 1) .25s both; }
+    @media (prefers-reduced-motion: reduce) { .topbar::after, .menu-intro h2, .cart-count.bump { animation: none; } }
+    .menu-photo { background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 900 360%22 preserveAspectRatio=%22xMidYMid slice%22%3E%3Cdefs%3E%3ClinearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%2317471f%22/%3E%3Cstop offset=%221%22 stop-color=%22%232c7a41%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22900%22 height=%22360%22 fill=%22url%28%23g%29%22/%3E%3Cpath d=%22M-30 330Q450-60 930 330Q450 430-30 330Z%22 fill=%22%233c9452%22/%3E%3Cpath d=%22M-30 330Q450 150 930 330%22 stroke=%22%231F5A2E%22 stroke-width=%225%22 fill=%22none%22/%3E%3Cg stroke=%22%23231815%22 stroke-width=%224%22%3E%3Cellipse cx=%22300%22 cy=%22240%22 rx=%22100%22 ry=%2234%22 fill=%22%23D9982F%22/%3E%3Cellipse cx=%22318%22 cy=%22218%22 rx=%22100%22 ry=%2234%22 fill=%22%23E8B04A%22/%3E%3Cellipse cx=%22336%22 cy=%22196%22 rx=%22100%22 ry=%2234%22 fill=%22%23F2C766%22/%3E%3Cpath d=%22M270 196q66-22 130 0M280 206q56 14 112 0%22 fill=%22none%22 stroke-width=%223%22/%3E%3Cpath d=%22M90 290L250 250L90 214Z%22 fill=%22%23E9B24D%22/%3E%3Ccircle cx=%22590%22 cy=%22215%22 r=%2288%22 fill=%22%23fff%22/%3E%3Ccircle cx=%22590%22 cy=%22212%22 r=%2260%22 fill=%22%23C9822B%22/%3E%3Ccircle cx=%22590%22 cy=%22150%22 r=%220%22/%3E%3Ccircle cx=%22780%22 cy=%22250%22 r=%2262%22 fill=%22%23B3261E%22/%3E%3Ccircle cx=%22780%22 cy=%22250%22 r=%2244%22 fill=%22%23D1491C%22/%3E%3C/g%3E%3Cg fill=%22%23F2B705%22%3E%3Ccircle cx=%22570%22 cy=%22195%22 r=%226%22/%3E%3Ccircle cx=%22605%22 cy=%22205%22 r=%226%22/%3E%3Ccircle cx=%22585%22 cy=%22232%22 r=%226%22/%3E%3Ccircle cx=%22620%22 cy=%22228%22 r=%225%22/%3E%3C/g%3E%3Cg fill=%22%238a2a1c%22%3E%3Ccircle cx=%22560%22 cy=%22220%22 r=%225%22/%3E%3Ccircle cx=%22600%22 cy=%22185%22 r=%225%22/%3E%3Ccircle cx=%22612%22 cy=%22245%22 r=%225%22/%3E%3C/g%3E%3Cpath d=%22M700 140q40 10 60-20q-30-14-60 20Z%22 fill=%22%23B3261E%22 stroke=%22%23231815%22 stroke-width=%223%22/%3E%3Cpath d=%22M700 140q-18 6-30 22%22 stroke=%22%231F5A2E%22 stroke-width=%225%22 fill=%22none%22/%3E%3C/svg%3E") center / cover no-repeat, linear-gradient(135deg, var(--leaf), #f7d96b); }
+    .quick-picks { display: flex; align-items: center; gap: 8px; overflow-x: auto; padding: 4px 2px 10px; }
+    .quick-label { flex: none; font-family: var(--display); font-size: 17px; color: var(--kumkum); }
+    .quick-chip { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border: 2px solid var(--ink); border-radius: 999px; background: var(--tint); color: var(--ink); font: 600 13px/1 inherit; font-family: inherit; cursor: pointer; }
+    .quick-chip:hover { background: var(--turmeric); transform: translate(-1px, -1px); box-shadow: 2px 2px 0 var(--ink); }
+    .quick-chip b { padding: 2px 6px; border-radius: 999px; background: var(--kumkum); color: #fff; font-size: 11px; }
+    .service-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 4px; padding: 0; border: 0; }
+    .service-toggle legend { margin-bottom: 8px; padding: 0; font-size: 12px; color: var(--muted); }
+    .service-option { position: relative; display: block; cursor: pointer; }
+    .service-option input { position: absolute; opacity: 0; inset: 0; }
+    .service-option span { display: grid; gap: 2px; padding: 12px; border: 2px solid var(--ink); border-radius: 6px; background: #fff; }
+    .service-option b { font-size: 15px; }
+    .service-option small { color: var(--muted); font-size: 11px; }
+    .service-option input:checked + span { background: var(--turmeric); box-shadow: 4px 4px 0 var(--ink); transform: translate(-1px, -1px); }
+    .service-option input:focus-visible + span { outline: 3px solid var(--kumkum); outline-offset: 2px; }
+    .delivery-fields { display: grid; gap: 12px; padding: 12px; border: 2px dashed var(--ink); border-radius: 6px; background: var(--tint); }
+    .delivery-fields[hidden] { display: none; }
+    /* ===== Opening splash: the shop shutter lifts ===== */
+    .splash { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--turmeric); border-bottom: 3px solid var(--ink); cursor: pointer; transition: transform .9s cubic-bezier(.76, 0, .24, 1); overflow: hidden; }
+    .splash::before { content: ""; position: absolute; inset: auto 0 0 0; height: 18px; border-top: 3px solid var(--ink); background: var(--kaavi); }
+    .splash::after { content: "மதுரை"; position: absolute; right: -2vw; bottom: -4vw; font-weight: 700; font-size: clamp(160px, 38vw, 420px); line-height: 1; color: transparent; -webkit-text-stroke: 2px rgba(35, 24, 21, .22); pointer-events: none; }
+    .splash.lift { transform: translateY(-101%); }
+    .splash-inner { position: relative; z-index: 1; display: grid; justify-items: center; gap: 10px; padding: 24px; text-align: center; color: var(--ink); }
+    .splash-crown { width: 74px; height: 74px; margin-bottom: 6px; animation: splash-drop .7s cubic-bezier(.2, .9, .3, 1.2) both; }
+    .splash-name { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(54px, 15vw, 150px); line-height: .95; letter-spacing: .01em; }
+    .splash-name span { display: block; }
+    .splash-name i { display: inline-block; font-style: normal; animation: splash-rise .6s cubic-bezier(.2, .9, .3, 1) both; animation-delay: calc(.25s + var(--n) * 55ms); }
+    .splash-tamil { margin: 4px 0 0; color: var(--kumkum); font-size: clamp(20px, 4.4vw, 34px); font-weight: 700; animation: splash-fade .6s ease 1.1s both; }
+    .splash-sub { margin: 0; padding: 5px 14px; border-radius: 999px; background: var(--ink); color: var(--turmeric); font-size: 12px; font-weight: 600; letter-spacing: .08em; animation: splash-fade .6s ease 1.3s both; }
+    @keyframes splash-rise { from { opacity: 0; transform: translateY(.6em) rotate(4deg); } to { opacity: 1; transform: none; } }
+    @keyframes splash-drop { from { opacity: 0; transform: translateY(-40px) scale(.7); } to { opacity: 1; transform: none; } }
+    @keyframes splash-fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    body.splashing .menu-intro h2, body.splashing .topbar::after { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) { .splash { transition-duration: .01s; } .splash-name i, .splash-crown, .splash-tamil, .splash-sub { animation: none; } }
+    .menu-hero-image { object-fit: cover; object-position: center; }
+    .hero-credit { position: absolute; right: 10px; bottom: 8px; z-index: 2; padding: 2px 8px; border-radius: 3px; background: rgba(35, 24, 21, .72); color: #fff; font-size: 10px; text-decoration: none; }
+    .hero-credit[hidden] { display: none; }
+    .dish-thumbnail.has-art { background-size: cover; background-position: center; background-repeat: no-repeat; }
+    .dish-thumbnail.has-art::before { content: none; }
+    .nonveg-chip { border-color: #8a2a1c; color: #8a2a1c; }
+    .nonveg-chip::before { background: #8a2a1c; }
+    .nonveg-chip[aria-pressed="true"] { background: #8a2a1c; color: #fff; }
+    .nonveg-chip[aria-pressed="true"]::before { background: #fff; }
+    .detail-photo { background-size: cover; }
+    :focus-visible { outline: 3px solid var(--kumkum); outline-offset: 2px; }
+    @media (max-width: 560px) {
+      body { background: #fff; }
+      .menu-shell { border: 0; border-radius: 0; box-shadow: none; }
+      .menu-hero-copy::after { font-size: 120px; bottom: -22px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="splash" class="splash" role="presentation" aria-hidden="true">
+    <div class="splash-inner">
+      <svg class="splash-crown" viewBox="0 0 74 74" aria-hidden="true"><circle cx="37" cy="37" r="34" fill="#B3261E" stroke="#231815" stroke-width="3"/><path d="M17 28l10 8 10-18 10 18 10-8-5 22H22z" fill="#F2B705" stroke="#231815" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <h1 class="splash-name" id="splash-name">SULTHAN HOTEL</h1>
+      <p class="splash-tamil">சுல்தான் ஹோட்டல்</p>
+      <p class="splash-sub">BB KULAM · MADURAI</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var splash = document.getElementById("splash");
+      if (/^#request=/.test(location.hash)) { splash.remove(); return; }
+      document.body.classList.add("splashing");
+      var name = document.getElementById("splash-name"), n = 0;
+      name.setAttribute("aria-label", "Sulthan Hotel");
+      name.innerHTML = "SULTHAN HOTEL".split(" ").map(function (word) {
+        return "<span>" + word.split("").map(function (c) { return '<i style="--n:' + (n++) + '">' + c + "</i>"; }).join("") + "</span>";
+      }).join("");
+      var done = false;
+      function open() {
+        if (done) return; done = true;
+        document.body.classList.remove("splashing");
+        splash.classList.add("lift");
+        setTimeout(function () { splash.remove(); }, 1000);
+      }
+      splash.addEventListener("click", open);
+      document.addEventListener("keydown", open, { once: true });
+      setTimeout(open, matchMedia("(prefers-reduced-motion: reduce)").matches ? 700 : 2300);
+    })();
+  </script>
+  <main class="menu-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 80 80" focusable="false">
+            <circle cx="40" cy="40" r="37" fill="#245b7f" stroke="#c7deef" stroke-width="2"/>
+            <circle cx="40" cy="40" r="32" fill="none" stroke="#e4f2fb" stroke-opacity=".7"/>
+            <path d="M21 23l10 8 9-14 9 14 10-8-5 21H26z" fill="#e5d09a"/>
+            <circle cx="21" cy="23" r="2" fill="#fff0bd"/>
+            <circle cx="40" cy="17" r="2" fill="#fff0bd"/>
+            <circle cx="59" cy="23" r="2" fill="#fff0bd"/>
+            <path d="M28 46h24" stroke="#c7deef" stroke-width="1.5"/>
+            <text x="40" y="66" fill="#fff8e8" font-family="Georgia, serif" font-size="18" font-weight="bold" letter-spacing="1" text-anchor="middle">SH</text>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">SULTHAN HOTEL 🍽️</h1>
+            <p class="brand-subtitle">Indian &amp; Chinese Restaurant · Taste the Royal Flavour! 👑</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="menu-content" aria-labelledby="menu-title">
+        <div class="menu-intro">
+          <div class="menu-photo">
+            <!-- Hero photo order: your shop photo (assets/shop.jpg) -> your parotta photo -> stock parotta photo -> illustration -->
+            <img class="menu-hero-image" src="assets/shop.jpg" alt="Sulthan Hotel and our fresh parotta"
+              data-fb="assets/ceylon-parotta.png|https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Parotta_01.jpg/960px-Parotta_01.jpg"
+              onerror="var f=(this.dataset.fb||'').split('|').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0];}else{this.remove();}"
+              onload="var c=document.querySelector('.hero-credit');if(c)c.hidden=this.src.indexOf('wikimedia')<0;">
+            <a class="hero-credit" href="https://commons.wikimedia.org/wiki/File:Parotta_01.jpg" target="_blank" rel="noopener noreferrer" hidden>Photo: Wikimedia Commons</a>
+            <div class="photo-badge" aria-label="Madurai local flavour">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 3c5 0 6 6 0 13C10 9 11 3 16 3ZM29 16c0 5-6 6-13 0 7-6 13-5 13 0ZM16 29c-5 0-6-6 0-13 6 7 5 13 0 13ZM3 16c0-5 6-6 13 0-7 6-13 5-13 0Z"/>
+                <circle cx="16" cy="16" r="2"/>
+              </svg>
+              <span class="photo-badge-copy"><strong>MADURAI</strong><small>LOCAL FLAVOUR</small></span>
+            </div>
+          </div>
+          <div class="menu-hero-copy">
+            <div class="menu-kicker"><span aria-hidden="true">✦</span> SULTHAN HOTEL · BB KULAM, MADURAI</div>
+            <p class="menu-tamil-tagline" lang="ta">மதுரையின் சுவை, மனமார்ந்த விருந்து</p>
+            <h2 id="menu-title">Madurai,<br>on a plate.</h2>
+            <p class="menu-note">Flaky parottas, comforting dosas, biryanis and Indo-Chinese favourites.</p>
+            <div class="hero-actions">
+              <a class="hero-button" href="#menu-groups">Explore the menu <span aria-hidden="true">↓</span></a>
+              <button id="hero-reservation" class="hero-button secondary" type="button">Book a table</button>
+            </div>
+            <div class="hero-contact-actions" aria-label="Contact Sulthan Hotel">
+              <a href="https://wa.me/917448688384" target="_blank" rel="noopener noreferrer">Contact on WhatsApp</a>
+              <a href="tel:+917448688384">Call +91 74486 88384</a>
+            </div>
+          </div>
+        </div>
+        <div class="menu-toolbar">
+          <div class="search-wrap">
+            <input id="menu-search" type="search" placeholder="Search dishes..." aria-label="Search menu">
+          </div>
+          <button id="reservation-button" class="outline-button reservation-button" type="button">Table Booking</button>
+          <button id="cart-button" class="outline-button" type="button">Cart <span id="cart-count" class="cart-count">0</span></button>
+          <button id="share-button" class="outline-button" type="button">Share Menu</button>
+          <button id="sold-out-toggle" class="outline-button sold-out-toggle" type="button" aria-pressed="false">Hide sold-out</button>
+          <div id="filter-bar" class="filter-bar" aria-label="Menu category filters"></div>
+        </div>
+        <aside class="offer-banner" aria-label="New Year offer">
+          <div>
+            <strong>✨ New Year Special · 1 January 2027</strong>
+            <p>Order more than 3 food items. Please contact the restaurant for offer details.</p>
+          </div>
+          <span class="offer-sparkle" aria-hidden="true">🎉</span>
+        </aside>
+        <div id="quick-picks" class="quick-picks" aria-label="Quick add"></div>
+        <div id="menu-groups" class="menu-groups">
+            <section class="menu-group" aria-labelledby="dosa-heading">
+              <h3 id="dosa-heading">Dosa</h3>
+              <div class="menu-items">
+                <span class="menu-item">Normal Dosa</span>
+                <span class="menu-item">Ghee Dosa</span>
+                <span class="menu-item">Podi Dosa</span>
+                <span class="menu-item">Special Dosa</span>
+                <span class="menu-item">Egg Dosa</span>
+                <span class="menu-item">Chicken Dosa</span>
+                <span class="menu-item">Mutton Dosa</span>
+              </div>
+            </section>
+            <section class="menu-group" aria-labelledby="parotta-heading">
+              <h3 id="parotta-heading">Parotta</h3>
+              <div class="menu-items">
+                <span class="menu-item">Parotta</span>
+                <span class="menu-item">Ceylon Parotta</span>
+                <span class="menu-item">Chicken Ceylon Parotta</span>
+                <span class="menu-item">Elaiparotta</span>
+                <span class="menu-item">Chilli Parotta</span>
+                <span class="menu-item">Veg Chu Parotta</span>
+                <span class="menu-item">Mutta Parotta</span>
+                <span class="menu-item">Chicken Mutta Parotta</span>
+              </div>
+            </section>
+            <section class="menu-group" aria-labelledby="rice-heading">
+              <h3 id="rice-heading">Rice &amp; Noodles</h3>
+              <div class="menu-items">
+                <span class="menu-item">Chicken Fried Rice</span>
+                <span class="menu-item">Chicken Biryani</span>
+                <span class="menu-item">Mutton Biryani</span>
+                <span class="menu-item">Veg Fried Rice</span>
+                <span class="menu-item">Veg Noodles</span>
+                <span class="menu-item">Chicken Noodles</span>
+                <span class="menu-item">Chicken Schezwan Rice</span>
+                <span class="menu-item">Chicken Schezwan Noodles</span>
+                <span class="menu-item">Chicken Manchurian Rice</span>
+                <span class="menu-item">Chicken Manchurian Noodles</span>
+                <span class="menu-item">Mushroom Schezwan Fried Rice</span>
+                <span class="menu-item">Mushroom Garlic Fried Rice</span>
+                <span class="menu-item">Paneer Rice</span>
+              </div>
+            </section>
+            <section class="menu-group" aria-labelledby="meals-heading">
+              <h3 id="meals-heading">Meals</h3>
+              <div class="menu-items">
+                <span class="menu-item">Veg Meal</span>
+                <span class="menu-item">Non-Veg Meals</span>
+              </div>
+            </section>
+            <section class="menu-group" aria-labelledby="starters-heading">
+              <h3 id="starters-heading">Starters &amp; Gravies</h3>
+              <div class="menu-items">
+                <span class="menu-item">Paneer 65</span>
+                <span class="menu-item">Chicken 65</span>
+                <span class="menu-item">Chicken 65 Gravy</span>
+                <span class="menu-item">Gobi 65</span>
+                <span class="menu-item">Mushroom 65</span>
+                <span class="menu-item">Chicken Manchurian</span>
+                <span class="menu-item">Chicken Manchurian Gravy</span>
+                <span class="menu-item">Mushroom Manchurian Gravy/Dry</span>
+                <span class="menu-item">Chicken Leg Piece</span>
+                <span class="menu-item">Chicken Leg Piece Gravy</span>
+                <span class="menu-item">Chicken Leg Piece Roast</span>
+                <span class="menu-item">Chicken Lollipop (4 Pieces)</span>
+                <span class="menu-item">Chicken Crispy</span>
+                <span class="menu-item">Dragon Chicken with Cashew Nuts</span>
+                <span class="menu-item">Boneless Chicken (100g)</span>
+                <span class="menu-item">Boneless Chicken Lemon Chilli</span>
+                <span class="menu-item">Chettinad Chilli Chicken Gravy</span>
+                <span class="menu-item">Paneer Butter Masala</span>
+                <span class="menu-item">Mutton Roast</span>
+                <span class="menu-item">Mutton Sukka Gravy</span>
+              </div>
+            </section>
+            <section class="menu-group" aria-labelledby="combos-heading">
+              <h3 id="combos-heading">Combos</h3>
+              <div class="menu-items">
+                <span class="menu-item combo-item">2 Parotta + 100g Boneless Chicken</span>
+                <span class="menu-item combo-item">Chicken Combo Biryani Rice (Serves 2–3)</span>
+                <span class="menu-item combo-item">Mutton Combo Biryani Rice (Serves 2–3)</span>
+              </div>
+            </section>
+      </div>
+      <section class="review-section" aria-labelledby="reviews-title">
+        <h2 id="reviews-title" class="section-heading">Guest Reviews</h2>
+        <p id="rating-summary" class="section-caption rating-summary">No reviews yet</p>
+        <p class="section-caption">Reviews are saved in this browser on this device.</p>
+        <form id="review-form" class="review-form">
+          <input class="review-author" name="name" maxlength="40" required placeholder="Your name" aria-label="Your name">
+          <div class="star-picker" role="radiogroup" aria-label="Your rating">
+            <label aria-label="1 star"><input type="radio" name="rating" value="1" required>★</label>
+            <label aria-label="2 stars"><input type="radio" name="rating" value="2">★</label>
+            <label aria-label="3 stars"><input type="radio" name="rating" value="3">★</label>
+            <label aria-label="4 stars"><input type="radio" name="rating" value="4">★</label>
+            <label aria-label="5 stars"><input type="radio" name="rating" value="5">★</label>
+          </div>
+          <textarea name="comment" maxlength="300" required placeholder="Share your experience (max 300 characters)" aria-label="Your review"></textarea>
+          <button class="primary-button" type="submit">Post Review</button>
+        </form>
+        <div id="review-list" class="review-list"></div>
+      </section>
+      <section class="location-section" aria-labelledby="location-title">
+        <h2 id="location-title" class="section-heading">Find Us</h2>
+        <p class="section-caption">Visit Sulthan Hotel in BB Kulam, Madurai.</p>
+        <div class="location-layout">
+          <div class="location-details">
+            <p>📍 BB Kulam, Madurai</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=BB+Kulam%2C+Madurai" target="_blank" rel="noopener noreferrer">Open directions in Google Maps ↗</a>
+          </div>
+          <iframe class="map-frame" title="Map showing BB Kulam, Madurai" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=BB%20Kulam%2C%20Madurai&amp;output=embed"></iframe>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="cart-drawer" class="drawer" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button id="cart-close" class="icon-close" type="button" aria-label="Close cart">&times;</button>
+    </div>
+    <div id="cart-list" class="cart-list"></div>
+    <div class="cart-total"><span>Total</span><span id="cart-total">₹0</span></div>
+    <button id="checkout-button" class="primary-button cart-checkout" type="button" disabled>Place Order on WhatsApp</button>
+  </aside>
+
+  <div id="order-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="order-title">Complete Your Order</h3>
+        <button id="order-close" class="icon-close" type="button" aria-label="Close order form">&times;</button>
+      </div>
+      <form id="order-form" class="reservation-form order-form">
+        <label>Name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+        <label>Phone<input name="phone" type="tel" required autocomplete="tel" placeholder="Your phone number"></label>
+        <fieldset class="service-toggle">
+          <legend>How would you like your order?</legend>
+          <label class="service-option"><input type="radio" name="orderType" value="Pickup" checked><span><b>🛍️ Pickup</b><small>Collect from the restaurant</small></span></label>
+          <label class="service-option"><input type="radio" name="orderType" value="Delivery"><span><b>🛵 Delivery</b><small>To your door</small></span></label>
+        </fieldset>
+        <div id="delivery-address-label" class="delivery-fields" hidden>
+          <label>Delivery address
+            <input name="address" autocomplete="street-address" placeholder="Door no., street, area">
+          </label>
+          <label>Landmark (optional)
+            <input name="landmark" placeholder="Near temple, bus stop, shop…">
+          </label>
+          <input type="hidden" name="map">
+          <button id="share-location" class="outline-button" type="button">📍 Share my live location</button>
+          <p id="location-status" class="order-help" aria-live="polite"></p>
+          <p class="order-help">Delivery charge, if any, is confirmed by the restaurant on WhatsApp.</p>
+        </div>
+        <button class="primary-button" type="submit">Continue to WhatsApp</button>
+      </form>
+      <div id="order-result" class="order-result" hidden>
+        <p><strong>Almost done:</strong> Tap <strong>Open WhatsApp app</strong> below to start WhatsApp. If your browser asks, allow it to open WhatsApp. Press <strong>Send</strong> there to deliver the order to Sulthan Hotel at +91 74486 88384. If the app still does not open, use WhatsApp Web below or call the restaurant. The restaurant will reply to confirm the order.</p>
+        <label for="order-message">Order message</label>
+        <textarea id="order-message" readonly></textarea>
+        <div class="order-actions">
+          <a id="open-order-whatsapp" class="primary-button" target="_blank" rel="noopener noreferrer">Open WhatsApp app</a>
+          <a id="open-order-whatsapp-web" class="outline-button" target="_blank" rel="noopener noreferrer">Use WhatsApp Web</a>
+          <button id="copy-order-message" class="outline-button" type="button">Copy message</button>
+          <a class="outline-button" href="tel:+917448688384">Call restaurant</a>
+        </div>
+        <button id="edit-order-details" class="outline-button" type="button">Edit order details</button>
+      </div>
+      <p class="order-help">Confirm delivery availability and charges with the restaurant.</p>
+    </div>
+  </div>
+
+  <div id="reservation-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="reservation-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="reservation-title">Reserve a Table</h3>
+        <button id="reservation-close" class="icon-close" type="button" aria-label="Close reservation">&times;</button>
+      </div>
+      <form id="reservation-form" class="reservation-form">
+        <label class="full">Name<input name="name" required placeholder="Your name"></label>
+        <label class="full">Phone<input name="phone" type="tel" required placeholder="Phone number"></label>
+        <label>Date<input name="date" type="date" required></label>
+        <label>Time<input name="time" type="time" required></label>
+        <label class="full">Guests
+          <select name="guests" required>
+            <option value="1">1 Guest</option><option value="2">2 Guests</option><option value="3">3 Guests</option>
+            <option value="4">4 Guests</option><option value="5">5 Guests</option><option value="6">6 Guests</option>
+          </select>
+        </label>
+        <button class="primary-button full" type="submit">Request on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+  <div id="detail-modal" class="modal detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="detail-title">Dish Details</h3>
+        <button id="detail-close" class="icon-close" type="button" aria-label="Close dish details">&times;</button>
+      </div>
+      <div id="detail-content" class="detail-content"></div>
+    </div>
+  </div>
+  <button id="cart-bar" class="cart-bar" type="button" hidden>
+    <span><strong id="cart-bar-summary"></strong><small id="cart-bar-offer"></small></span>
+    <span class="cart-bar-go">View cart</span>
+  </button>
+  <div id="staff-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="staff-title">
+    <div class="modal-card staff-card">
+      <div class="modal-header">
+        <h3 id="staff-title">Restaurant — New Request</h3>
+        <button id="staff-close" class="icon-close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="staff-body"></div>
+    </div>
+  </div>
+  <div id="share-toast" class="share-toast" role="status" aria-live="polite"></div>
+  <div class="chatbot">
+    <section id="chat-panel" class="chat-panel" aria-label="Chat with Sulthan Hotel" hidden>
+      <header class="chat-header">
+        <div class="chat-header-copy">
+          <strong>Sulthan Hotel Help</strong>
+          <span>Ask about dishes, prices, orders, or location</span>
+        </div>
+        <button id="chat-close" class="chat-close" type="button" aria-label="Close chat">&times;</button>
+      </header>
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div class="chat-quick-prompts" aria-label="Suggested questions">
+        <button type="button" data-chat-question="What vegetarian dishes do you have?">Veg options</button>
+        <button type="button" data-chat-question="How can I place an order?">How to order?</button>
+        <button type="button" data-chat-question="Where are you located?">Location</button>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <input id="chat-input" type="text" autocomplete="off" maxlength="240" aria-label="Type your question" placeholder="Type your question...">
+        <button class="primary-button" type="submit">Send</button>
+      </form>
+    </section>
+    <button id="chat-toggle" class="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-panel">💬 Ask us</button>
+  </div>
+
+  <script>
+    const menuData = [
+      ["Dosa", ["Normal Dosa","Ghee Dosa","Podi Dosa","Special Dosa","Egg Dosa","Chicken Dosa","Mutton Dosa"]],
+      ["Parotta", ["Parotta","Ceylon Parotta","Chicken Ceylon Parotta","Elaiparotta","Chilli Parotta","Veg Chu Parotta","Mutta Parotta","Chicken Mutta Parotta"]],
+      ["Rice & Noodles", ["Chicken Fried Rice","Chicken Biryani","Mutton Biryani","Veg Fried Rice","Veg Noodles","Chicken Noodles","Chicken Schezwan Rice","Chicken Schezwan Noodles","Chicken Manchurian Rice","Chicken Manchurian Noodles","Mushroom Schezwan Fried Rice","Mushroom Garlic Fried Rice","Paneer Rice"]],
+      ["Meals", ["Veg Meal","Non-Veg Meals"]],
+      ["Starters & Gravies", ["Paneer 65","Chicken 65","Chicken 65 Gravy","Gobi 65","Mushroom 65","Chicken Manchurian","Chicken Manchurian Gravy","Mushroom Manchurian Gravy/Dry","Chicken Leg Piece","Chicken Leg Piece Gravy","Chicken Leg Piece Roast","Chicken Lollipop (4 Pieces)","Chicken Crispy","Dragon Chicken with Cashew Nuts","Boneless Chicken (100g)","Boneless Chicken Lemon Chilli","Chettinad Chilli Chicken Gravy","Paneer Butter Masala","Mutton Roast","Mutton Sukka Gravy"]],
+      ["Combos", ["2 Parotta + 100g Boneless Chicken","Chicken Combo Biryani Rice (Serves 2–3)","Mutton Combo Biryani Rice (Serves 2–3)"]]
+    ];
+    const vegNames = new Set([
+      "Normal Dosa","Ghee Dosa","Podi Dosa","Special Dosa","Parotta","Ceylon Parotta","Elaiparotta","Chilli Parotta","Veg Chu Parotta",
+      "Veg Fried Rice","Veg Noodles","Veg Meal","Paneer 65","Gobi 65","Mushroom 65","Mushroom Manchurian Gravy/Dry",
+      "Mushroom Schezwan Fried Rice","Mushroom Garlic Fried Rice","Paneer Rice","Paneer Butter Masala"
+    ]);
+    const foodPhotos = {
+      dosa: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dosa-chutney-sambhar.jpg/960px-Dosa-chutney-sambhar.jpg",
+        credit: "Roland · CC BY 2.0",
+        source: "https://commons.wikimedia.org/wiki/File:Dosa-chutney-sambhar.jpg"
+      },
+      gheeDosa: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ghee_Dosa.jpg/500px-Ghee_Dosa.jpg",
+        credit: "आर्या जोशी · CC BY-SA 4.0",
+        source: "https://commons.wikimedia.org/wiki/File:Ghee_Dosa.jpg"
+      },
+      podiDosa: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Podi_Dosa.jpg/500px-Podi_Dosa.jpg",
+        credit: "Manukrishnan80 · CC BY-SA 3.0",
+        source: "https://commons.wikimedia.org/wiki/File:Podi_Dosa.jpg"
+      },
+      parotta: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Parotta_01.jpg/960px-Parotta_01.jpg",
+        credit: "Wikimedia Commons contributor (see source page)",
+        source: "https://commons.wikimedia.org/wiki/File:Parotta_01.jpg"
+      },
+      ceylonParotta: {
+        src: "assets/ceylon-parotta.png",
+        credit: "Photo provided by you",
+        source: null
+      },
+      elaiParotta: {
+        src: "assets/elai-parotta.png",
+        credit: "Photo provided by you",
+        source: null
+      },
+      muttaParotta: {
+        src: "assets/mutta-parotta.png",
+        credit: "Photo provided by you",
+        source: null
+      },
+      chickenBiryani: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Chicken_biriyani-_My_cafe_restaurant_-_Meghalaya_DSC_009.jpg/960px-Chicken_biriyani-_My_cafe_restaurant_-_Meghalaya_DSC_009.jpg",
+        credit: "Gitika Gayan · CC BY-SA 4.0",
+        source: "https://commons.wikimedia.org/wiki/File:Chicken_biriyani-_My_cafe_restaurant_-_Meghalaya_DSC_009.jpg"
+      },
+      muttonBiryani: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mutton_biryani.JPG/960px-Mutton_biryani.JPG",
+        credit: "Wikimedia Commons contributor (see source page)",
+        source: "https://commons.wikimedia.org/wiki/File:Mutton_biryani.JPG"
+      },
+      friedRice: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Fried_Rice_with_Fried_Chicken.jpg/960px-Fried_Rice_with_Fried_Chicken.jpg",
+        credit: "BobbySire · CC BY-SA 4.0",
+        source: "https://commons.wikimedia.org/wiki/File:Fried_Rice_with_Fried_Chicken.jpg"
+      },
+      vegetableFriedRice: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kerala_vegetable_fried_rice.jpg/500px-Kerala_vegetable_fried_rice.jpg",
+        credit: "Ganesh Mohan T · CC BY-SA 4.0",
+        source: "https://commons.wikimedia.org/wiki/File:Kerala_vegetable_fried_rice.jpg"
+      },
+      southIndianMeal: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%274%27_A_Southern_Indian_Thali%2C_traditional_style_of_serving_meal_in_India.jpg/960px-%274%27_A_Southern_Indian_Thali%2C_traditional_style_of_serving_meal_in_India.jpg",
+        credit: "Wikimedia Commons contributor (see source page)",
+        source: "https://commons.wikimedia.org/wiki/File:%274%27_A_Southern_Indian_Thali,_traditional_style_of_serving_meal_in_India.jpg"
+      },
+      chicken65: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Chicken_65_%28Dish%29.jpg/960px-Chicken_65_%28Dish%29.jpg",
+        credit: "Amiyashrivastava · CC BY-SA 3.0",
+        source: "https://commons.wikimedia.org/wiki/File:Chicken_65_(Dish).jpg"
+      },
+      paneer: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Paneer_Butter_Masala_3.jpg/960px-Paneer_Butter_Masala_3.jpg",
+        credit: "Gannu03 · CC BY-SA 4.0",
+        source: "https://commons.wikimedia.org/wiki/File:Paneer_Butter_Masala_3.jpg"
+      },
+      schezwanRice: {
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Fried_rice_schezwan_style.jpg/500px-Fried_rice_schezwan_style.jpg",
+        credit: "Urniel · CC BY-SA 4.0",
+        source: "https://commons.wikimedia.org/wiki/File:Fried_rice_schezwan_style.jpg"
+      }
+    };
+    const categoryImages = {
+      "Dosa": foodPhotos.dosa,
+      "Parotta": foodPhotos.parotta,
+      "Rice & Noodles": foodPhotos.friedRice,
+      "Meals": foodPhotos.southIndianMeal,
+      "Starters & Gravies": foodPhotos.chicken65,
+      "Combos": foodPhotos.chickenBiryani
+    };
+    const categoryEmojis = {
+      "Dosa": "🥞", "Parotta": "🫓", "Rice & Noodles": "🍜",
+      "Meals": "🍛", "Starters & Gravies": "🍗", "Combos": "🍱"
+    };
+    const availabilityKey = "sulthanAvailability";
+    const availability = JSON.parse(localStorage.getItem(availabilityKey) || "{}");
+    const hideSoldOutKey = "sulthanHideSoldOut";
+    let hideSoldOut = localStorage.getItem(hideSoldOutKey) === "true";
+    const cart = {};
+    let diet = "all";
+    const dishPhotoCache = new Map();
+    const reviewsKey = "sulthanReviews";
+    const reviews = JSON.parse(localStorage.getItem(reviewsKey) || "[]");
+
+    function priceFor(category, name) {
+      if (category === "Combos") return 160;
+      if (name === "Normal Dosa") return 50;
+      if (name === "Chicken Biryani" || name === "Mutton Biryani") return 200;
+      if (category === "Dosa") return 100;
+      return 120;
+    }
+
+    function isVeg(name) {
+      if (/chicken|mutton|egg|meat|non-veg|boneless|lollipop/i.test(name)) return false;
+      return vegNames.has(name);
+    }
+
+    function addSteamElements(container) {
+      ["steam-one", "steam-two", "steam-three"].forEach((steamClass) => {
+        const steam = document.createElement("span");
+        steam.className = `steam ${steamClass}`;
+        steam.setAttribute("aria-hidden", "true");
+        container.appendChild(steam);
+      });
+    }
+
+    // Built-in dish illustrations: always visible, even offline. Your own photo in assets/dishes/ replaces them.
+    const artCache = {};
+    function dishKind(name, category) {
+      const n = name.toLowerCase();
+      if (/dosa/.test(n)) return "dosa";
+      if (/parotta|parota/.test(n)) return "parotta";
+      if (/biryani/.test(n)) return "biryani";
+      if (/noodle/.test(n)) return "noodles";
+      if (/rice/.test(n)) return "rice";
+      if (/egg|omelet|omelette/.test(n)) return "egg";
+      if (/65|fry|pepper|chilli|manchurian|tandoori|kabab|kebab|lollipop|roast|finger|popcorn/.test(n)) return "fry";
+      if (category === "Meals" || category === "Combos") return "meals";
+      return "curry";
+    }
+    function dishArt(name, category) {
+      const kind = dishKind(name, category);
+      if (artCache[kind]) return artCache[kind];
+      const o = 'stroke="#231815" stroke-width="2.5"';
+      const bg = '<rect width="64" height="64" fill="#FFE9A8"/>';
+      const plate = `${bg}<circle cx="32" cy="34" r="25" fill="#fff" ${o}/>`;
+      const mound = (fill) => `<path d="M14 40a18 17 0 0 1 36 0z" fill="${fill}" ${o} stroke-linejoin="round"/>`;
+      const parts = {
+        parotta: `${bg}<ellipse cx="32" cy="43" rx="23" ry="9" fill="#D9982F" ${o}/><ellipse cx="32" cy="34" rx="23" ry="9" fill="#E8B04A" ${o}/><ellipse cx="32" cy="25" rx="23" ry="9" fill="#F2C766" ${o}/><path d="M17 25q15-6 30 0" fill="none" stroke="#B8741C" stroke-width="2"/>`,
+        dosa: `${bg}<path d="M5 46L59 35L5 19Z" fill="#E9B24D" ${o} stroke-linejoin="round"/><circle cx="49" cy="50" r="8" fill="#fff" ${o}/><circle cx="49" cy="50" r="4" fill="#4a9a4f"/>`,
+        biryani: `${plate}${mound("#C9822B")}<circle cx="26" cy="33" r="2.4" fill="#F2B705"/><circle cx="36" cy="28" r="2.4" fill="#8a2a1c"/><circle cx="43" cy="35" r="2.4" fill="#F2B705"/><path d="M29 20q5-9 11-4q-3 7-11 4z" fill="#2e7d4f"/>`,
+        rice: `${plate}${mound("#F4E3A1")}<circle cx="25" cy="34" r="2.4" fill="#4a9a4f"/><circle cx="35" cy="28" r="2.4" fill="#E36A2A"/><circle cx="43" cy="35" r="2.4" fill="#4a9a4f"/>`,
+        noodles: `${plate}<path d="M15 27q8-8 17 0t17 0M13 35q9-8 19 0t19 0M15 43q8-8 17 0t17 0" fill="none" stroke="#C9822B" stroke-width="4.5" stroke-linecap="round"/>`,
+        curry: `${bg}<circle cx="32" cy="34" r="25" fill="#B3261E" ${o}/><circle cx="32" cy="34" r="18" fill="#D1491C"/><path d="M21 34q11-11 22 0" fill="none" stroke="#FFF4CC" stroke-width="3.5" stroke-linecap="round"/><circle cx="25" cy="42" r="3.2" fill="#F2B705"/>`,
+        fry: `${plate}<circle cx="24" cy="29" r="7.5" fill="#B3261E" ${o}/><circle cx="38" cy="27" r="7.5" fill="#C23A1E" ${o}/><circle cx="30" cy="41" r="7.5" fill="#B3261E" ${o}/><circle cx="44" cy="40" r="6" fill="#F2B705" ${o}/>`,
+        egg: `${plate}<ellipse cx="32" cy="34" rx="17" ry="14" fill="#FFFDF5" ${o}/><circle cx="32" cy="34" r="7.5" fill="#F2B705" stroke="#C9822B" stroke-width="1.5"/>`,
+        meals: `<rect width="64" height="64" fill="#2e7d4f"/><circle cx="32" cy="36" r="11" fill="#fff" ${o}/><circle cx="14" cy="18" r="6.5" fill="#B3261E" ${o}/><circle cx="32" cy="13" r="6.5" fill="#F2B705" ${o}/><circle cx="50" cy="18" r="6.5" fill="#8a2a1c" ${o}/><circle cx="14" cy="52" r="6.5" fill="#E36A2A" ${o}/><circle cx="50" cy="52" r="6.5" fill="#9ad06a" ${o}/>`
+      };
+      artCache[kind] = "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">${parts[kind]}</svg>`);
+      return artCache[kind];
+    }
+
+    function imageForDish(name, category) {
+      if (/ghee dosa/i.test(name)) return foodPhotos.gheeDosa;
+      if (/podi dosa/i.test(name)) return foodPhotos.podiDosa;
+      if (/schezwan/i.test(name) && /rice/i.test(name)) return foodPhotos.schezwanRice;
+      if (/^veg fried rice$/i.test(name)) return foodPhotos.vegetableFriedRice;
+      if (/ceylon parotta/i.test(name)) return foodPhotos.ceylonParotta;
+      if (/^elaiparotta$/i.test(name)) return foodPhotos.elaiParotta;
+      if (/mutta parotta/i.test(name)) return foodPhotos.muttaParotta;
+      if (/dosa/i.test(name)) return foodPhotos.dosa;
+      if (/parotta/i.test(name)) return foodPhotos.parotta;
+      if (/chicken biryani/i.test(name)) return foodPhotos.chickenBiryani;
+      if (/mutton biryani/i.test(name)) return foodPhotos.muttonBiryani;
+      if (/biryani/i.test(name)) return /mutton/i.test(name) ? foodPhotos.muttonBiryani : foodPhotos.chickenBiryani;
+      if (/veg.*fried rice|paneer rice|mushroom.*fried rice|mushroom.*rice/i.test(name)) return foodPhotos.southIndianMeal;
+      if (/fried rice|rice|noodles/i.test(name)) return foodPhotos.friedRice;
+      if (category === "Meals") return isVeg(name) ? foodPhotos.southIndianMeal : foodPhotos.chickenBiryani;
+      if (/chicken 65/i.test(name)) return foodPhotos.chicken65;
+      if (/paneer/i.test(name)) return foodPhotos.paneer;
+      if (isVeg(name)) return foodPhotos.southIndianMeal;
+      if (/mutton/i.test(name)) return foodPhotos.muttonBiryani;
+      return foodPhotos.chicken65;
+    }
+
+    function plainMetadata(value) {
+      return new DOMParser().parseFromString(value || "", "text/html").body.textContent.trim();
+    }
+
+    function normalizePhotoText(value) {
+      return value.toLowerCase().replace(/\bbiriyani\b/g, "biryani").replace(/[^a-z0-9]+/g, " ").trim();
+    }
+
+    function dishSlug(name) {
+      return name.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    }
+
+    // Looks for your own photo at assets/dishes/<dish-name>.jpg (or .png / .webp).
+    // If none exists, the curated stock photo from imageForDish() stays.
+    function getDishPhoto(name) {
+      if (dishPhotoCache.has(name)) return dishPhotoCache.get(name);
+      const slug = dishSlug(name);
+      const candidates = ["jpg", "jpeg", "png", "webp"].map((ext) => `assets/dishes/${slug}.${ext}`);
+      const lookup = candidates.reduce((chain, path) => chain.then((found) => found || new Promise((resolve) => {
+        const probe = new Image();
+        probe.onload = () => resolve({ src: path, credit: "Sulthan Hotel", source: null });
+        probe.onerror = () => resolve(null);
+        probe.src = path;
+      })), Promise.resolve(null));
+      dishPhotoCache.set(name, lookup);
+      return lookup;
+    }
+
+    const dishPhotoObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        const image = entry.target;
+        getDishPhoto(image.dataset.dishName).then((dishPhoto) => {
+          if (!dishPhoto || !image.isConnected) return;
+          image.style.visibility = "";
+          image.src = dishPhoto.src;
+          image.alt = dishPhoto.source
+            ? `Stock photo for ${image.dataset.dishName}`
+            : `Photo provided for ${image.dataset.dishName}`;
+          image.dataset.photoSource = dishPhoto.source;
+          image.dataset.photoCredit = dishPhoto.credit;
+        });
+      });
+    }, { root: document.querySelector(".menu-content"), rootMargin: "320px" });
+
+    function renderQuickPicks() {
+      const box = document.getElementById("quick-picks");
+      box.replaceChildren();
+      const picks = ["Parotta", "Ghee Dosa", "Chicken Biryani", "Mutton Biryani", "Chicken 65"];
+      const label = document.createElement("span");
+      label.className = "quick-label";
+      label.textContent = "Quick add";
+      box.appendChild(label);
+      picks.forEach((name) => {
+        const entry = menuData.find(([, names]) => names.includes(name));
+        if (!entry || availability[name] === false) return;
+        if (diet !== "all" && (diet === "veg") !== isVeg(name)) return;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "quick-chip";
+        button.textContent = `${name} · ₹${priceFor(entry[0], name)}`;
+        if (cart[name]) {
+          const qty = document.createElement("b");
+          qty.textContent = `×${cart[name].quantity}`;
+          button.appendChild(qty);
+        }
+        button.addEventListener("click", () => updateCart(name, entry[0], 1));
+        box.appendChild(button);
+      });
+    }
+
+    function renderMenu() {
+      renderQuickPicks();
+      const search = document.getElementById("menu-search").value.trim().toLowerCase();
+      const active = document.querySelector(".filter-button.active")?.dataset.category || "All";
+      const container = document.querySelector(".menu-groups");
+      container.replaceChildren();
+      let visibleCount = 0;
+
+      menuData.forEach(([category, names]) => {
+        if (active !== "All" && active !== category) return;
+        const matchingNames = names.filter((name) =>
+          name.toLowerCase().includes(search) && (!hideSoldOut || availability[name] !== false) && (diet === "all" || (diet === "veg") === isVeg(name))
+        );
+        if (!matchingNames.length) return;
+        visibleCount += matchingNames.length;
+
+        const group = document.createElement("section");
+        group.className = "menu-group";
+        const photo = document.createElement("div");
+        photo.className = "category-photo";
+        const photoImage = document.createElement("img");
+        photoImage.src = categoryImages[category].src;
+        photoImage.alt = `${category} food`;
+        photoImage.loading = "lazy";
+        photoImage.addEventListener("error", () => { photoImage.remove(); }, { once: true });
+        const photoTitle = document.createElement("span");
+        photoTitle.textContent = `${categoryEmojis[category]} ${category}`;
+        photo.append(photoImage, photoTitle);
+        const heading = document.createElement("h3");
+        heading.textContent = category;
+        const items = document.createElement("div");
+        items.className = "menu-items";
+
+        matchingNames.forEach((name) => {
+          const soldOut = availability[name] === false;
+          const item = document.createElement("div");
+          item.className = `menu-item ${category === "Combos" ? "combo-item" : ""}${soldOut ? " sold-out" : ""}`;
+          const quantity = cart[name]?.quantity || 0;
+          const dishImage = imageForDish(name, category);
+          item.innerHTML = `
+            <div class="item-main">
+              <span class="dish-thumbnail" data-emoji="${categoryEmojis[category]}"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="" data-dish-name="${name}" loading="lazy"></span>
+              <div class="item-copy"><button class="detail-button" type="button">${name}</button><strong class="menu-price">₹${priceFor(category, name)}</strong></div>
+            </div>
+            <div class="item-badges">
+              <span class="dish-badge ${isVeg(name) ? "veg" : "nonveg"}">${isVeg(name) ? "VEG" : "NON-VEG"}</span>
+              <span class="availability-badge ${soldOut ? "sold-out" : "available"}">${soldOut ? "Sold Out" : "Available"}</span>
+            </div>
+            <div class="item-actions">
+              <button class="availability-button" type="button">${soldOut ? "Mark Available" : "Mark Sold Out"}</button>
+              <button class="primary-button add-button" type="button" ${soldOut ? "disabled" : ""}>Add</button>
+              <div class="quantity-control ${quantity ? "visible" : ""}">
+                <button class="quantity-button minus" type="button" aria-label="Decrease quantity">−</button>
+                <span class="quantity-value">${quantity}</span>
+                <button class="quantity-button plus" type="button" aria-label="Increase quantity">+</button>
+              </div>
+            </div>`;
+
+          item.querySelector(".availability-button").addEventListener("click", () => {
+            availability[name] = soldOut;
+            localStorage.setItem(availabilityKey, JSON.stringify(availability));
+            renderMenu();
+          });
+          const thumbBox = item.querySelector(".dish-thumbnail");
+          thumbBox.classList.add("has-art");
+          thumbBox.style.backgroundImage = `url("${dishArt(name, category)}")`;
+          if (/dosa/i.test(name)) addSteamElements(thumbBox);
+          const thumbnail = item.querySelector(".dish-thumbnail img");
+          thumbnail.addEventListener("error", (event) => {
+            // Keep the element (so your own photo can still replace it) but hide the broken icon / alt text.
+            const failedImage = event.currentTarget;
+            failedImage.alt = "";
+            failedImage.style.visibility = "hidden";
+          });
+          if (thumbnail.complete && !thumbnail.naturalWidth) thumbnail.dispatchEvent(new Event("error"));
+          dishPhotoObserver.observe(thumbnail);
+          item.querySelector(".detail-button").addEventListener("click", () => showDishDetails(name, category));
+          item.querySelector(".add-button").addEventListener("click", () => updateCart(name, category, 1));
+          item.querySelector(".plus")?.addEventListener("click", () => updateCart(name, category, 1));
+          item.querySelector(".minus")?.addEventListener("click", () => updateCart(name, category, -1));
+          items.appendChild(item);
+        });
+        group.append(photo, heading, items);
+        container.appendChild(group);
+      });
+      if (!visibleCount) {
+        const empty = document.createElement("p");
+        empty.className = "empty-state";
+        empty.textContent = hideSoldOut ? "No available dishes match your filters." : "No dishes found.";
+        container.appendChild(empty);
+      }
+    }
+
+    function showDishDetails(name, category) {
+        const content = document.getElementById("detail-content");
+        content.replaceChildren();
+        const photo = document.createElement("div");
+        photo.className = "detail-photo";
+        const image = document.createElement("img");
+        const fallbackPhoto = { src: dishArt(name, category), source: null, credit: "Illustration of the dish, not a photo" };
+        image.src = fallbackPhoto.src;
+        image.alt = fallbackPhoto.source ? `Representative stock photo for ${name}` : `Illustration of ${name}`;
+        image.addEventListener("error", () => { image.src = fallbackPhoto.src; }, { once: true });
+        photo.appendChild(image);
+        if (/dosa/i.test(name)) addSteamElements(photo);
+        const nameHeading = document.createElement("h2");
+        nameHeading.className = "section-heading";
+        nameHeading.textContent = name;
+        const details = document.createElement("p");
+        details.textContent = `${category} · ₹${priceFor(category, name)} · ${isVeg(name) ? "Vegetarian" : "Non-vegetarian"}`;
+        const note = document.createElement("p");
+        note.textContent = fallbackPhoto.source
+          ? "This is a representative stock photo and may differ from the actual dish. For exact ingredients, spice level, and allergy information, please confirm with restaurant staff."
+          : "This is an illustration, not a photo of the actual dish. For exact ingredients, spice level, and allergy information, please confirm with restaurant staff.";
+        const attribution = document.createElement(fallbackPhoto.source ? "a" : "span");
+        if (fallbackPhoto.source) {
+          attribution.href = fallbackPhoto.source;
+          attribution.target = "_blank";
+          attribution.rel = "noopener noreferrer";
+        }
+        attribution.textContent = fallbackPhoto.source
+          ? `Photo: ${fallbackPhoto.credit} · View source and license`
+          : fallbackPhoto.credit;
+        attribution.style.cssText = "color:var(--forest);font-size:11px;";
+        content.append(photo, nameHeading, details, note, attribution);
+        document.getElementById("detail-modal").classList.add("open");
+        getDishPhoto(name).then((dishPhoto) => {
+          if (!dishPhoto || !image.isConnected) return;
+          image.src = dishPhoto.src;
+          image.alt = dishPhoto.source ? `Stock photo for ${name}` : `Photo provided for ${name}`;
+          if (dishPhoto.source) {
+            attribution.href = dishPhoto.source;
+            attribution.target = "_blank";
+            attribution.rel = "noopener noreferrer";
+            attribution.textContent = `Photo: ${dishPhoto.credit} · View source and license`;
+          } else {
+            attribution.removeAttribute("href");
+            attribution.removeAttribute("target");
+            attribution.textContent = `Photo: ${dishPhoto.credit}`;
+          }
+        });
+      }
+
+    function renderReviews() {
+        const list = document.getElementById("review-list");
+        list.replaceChildren();
+        if (!reviews.length) {
+          document.getElementById("rating-summary").textContent = "No reviews yet";
+          const empty = document.createElement("p");
+          empty.className = "section-caption";
+          empty.textContent = "Be the first to share a review.";
+          list.appendChild(empty);
+          return;
+        }
+        const average = reviews.reduce((sum, review) => sum + review.rating, 0) / reviews.length;
+        document.getElementById("rating-summary").textContent = `★ ${average.toFixed(1)} / 5 · ${reviews.length} review${reviews.length === 1 ? "" : "s"}`;
+        reviews.slice().reverse().forEach((review) => {
+          const card = document.createElement("article");
+          card.className = "review-card";
+          const author = document.createElement("strong");
+          author.textContent = review.name;
+          const stars = document.createElement("span");
+          stars.className = "review-stars";
+          stars.textContent = `${"★".repeat(review.rating)}${"☆".repeat(5 - review.rating)}`;
+          const comment = document.createElement("p");
+          comment.textContent = review.comment;
+          card.append(author, stars, comment);
+          list.appendChild(card);
+        });
+    }
+
+    function updateCart(name, category, change) {
+      const soldOut = availability[name] === false;
+      if (soldOut && change > 0) return;
+      const current = cart[name]?.quantity || 0;
+      const quantity = Math.max(0, current + change);
+      if (quantity) cart[name] = { name, category, quantity, price: priceFor(category, name) };
+      else delete cart[name];
+      renderMenu();
+      renderCart();
+    }
+
+    function renderCart() {
+      const list = document.getElementById("cart-list");
+      list.replaceChildren();
+      let total = 0;
+      let count = 0;
+      Object.values(cart).forEach((entry) => {
+        total += entry.price * entry.quantity;
+        count += entry.quantity;
+        const row = document.createElement("div");
+        row.className = "cart-row";
+        row.innerHTML = `<span class="cart-row-info">${entry.name}<small>₹${entry.price} × ${entry.quantity}</small></span>
+          <div class="quantity-control">
+            <button class="quantity-button minus" type="button" aria-label="Decrease ${entry.name}">−</button>
+            <span>${entry.quantity}</span>
+            <button class="quantity-button plus" type="button" aria-label="Increase ${entry.name}">+</button>
+          </div>
+          <strong>₹${entry.price * entry.quantity}</strong>`;
+        row.querySelector(".minus").addEventListener("click", () => updateCart(entry.name, entry.category, -1));
+        row.querySelector(".plus").addEventListener("click", () => updateCart(entry.name, entry.category, 1));
+        list.appendChild(row);
+      });
+      if (!count) list.innerHTML = "<p class='empty-state'>Your cart is empty.</p>";
+      const countBadge = document.getElementById("cart-count");
+      if (Number(countBadge.textContent) !== count) {
+        countBadge.classList.remove("bump");
+        void countBadge.offsetWidth;
+        countBadge.classList.add("bump");
+      }
+      countBadge.textContent = count;
+      const bar = document.getElementById("cart-bar");
+      bar.hidden = count === 0;
+      document.getElementById("cart-bar-summary").textContent = `${count} item${count === 1 ? "" : "s"} · ₹${total}`;
+      document.getElementById("cart-bar-offer").textContent = count > 3
+        ? "🎉 Eligible for the New Year offer (1 Jan)"
+        : `Add ${4 - count} more for the New Year offer (1 Jan)`;
+      document.getElementById("cart-total").textContent = `₹${total}`;
+      document.getElementById("checkout-button").disabled = count === 0;
+    }
+
+    const filterBar = document.getElementById("filter-bar");
+    const dietChips = [["veg", "Veg"], ["nonveg", "Non-veg"]].map(([key, label]) => {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = `veg-chip ${key}-chip`;
+      chip.setAttribute("aria-pressed", "false");
+      chip.textContent = label;
+      chip.addEventListener("click", () => {
+        diet = diet === key ? "all" : key;
+        dietChips.forEach((other) => other.setAttribute("aria-pressed", String(other.classList.contains(`${diet}-chip`))));
+        renderMenu();
+      });
+      return chip;
+    });
+    setTimeout(() => dietChips.forEach((chip) => filterBar.appendChild(chip)));
+    ["All", ...menuData.map(([category]) => category)].forEach((category, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = `filter-button${index === 0 ? " active" : ""}`;
+      button.dataset.category = category;
+      button.textContent = category;
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".filter-button").forEach((item) => item.classList.remove("active"));
+        button.classList.add("active");
+        renderMenu();
+      });
+      filterBar.appendChild(button);
+    });
+
+    document.getElementById("menu-search").addEventListener("input", renderMenu);
+    const soldOutToggle = document.getElementById("sold-out-toggle");
+    function updateSoldOutToggle() {
+      soldOutToggle.textContent = hideSoldOut ? "Show sold-out" : "Hide sold-out";
+      soldOutToggle.setAttribute("aria-pressed", String(hideSoldOut));
+    }
+    soldOutToggle.addEventListener("click", () => {
+      hideSoldOut = !hideSoldOut;
+      localStorage.setItem(hideSoldOutKey, String(hideSoldOut));
+      updateSoldOutToggle();
+      renderMenu();
+    });
+    const drawer = document.getElementById("cart-drawer");
+    const backdrop = document.getElementById("drawer-backdrop");
+    function closeCart() { drawer.classList.remove("open"); backdrop.classList.remove("open"); }
+    document.getElementById("cart-button").addEventListener("click", () => { drawer.classList.add("open"); backdrop.classList.add("open"); });
+    document.getElementById("cart-close").addEventListener("click", closeCart);
+    backdrop.addEventListener("click", closeCart);
+    const orderModal = document.getElementById("order-modal");
+    const orderForm = document.getElementById("order-form");
+    const orderType = orderForm.elements.orderType;
+    const deliveryAddressLabel = document.getElementById("delivery-address-label");
+    const deliveryAddress = orderForm.elements.address;
+    const orderResult = document.getElementById("order-result");
+    const orderMessage = document.getElementById("order-message");
+    document.getElementById("checkout-button").addEventListener("click", () => {
+      if (!Object.keys(cart).length) return;
+      orderForm.reset();
+      fillSavedContact();
+      document.getElementById("location-status").textContent = "";
+      orderForm.hidden = false;
+      orderResult.hidden = true;
+      deliveryAddressLabel.hidden = true;
+      deliveryAddress.required = false;
+      orderModal.classList.add("open");
+    });
+    document.getElementById("order-close").addEventListener("click", () => orderModal.classList.remove("open"));
+    orderModal.addEventListener("click", (event) => {
+      if (event.target === orderModal) orderModal.classList.remove("open");
+    });
+    orderForm.addEventListener("change", (event) => {
+      if (event.target.name !== "orderType") return;
+      const needsAddress = orderType.value === "Delivery";
+      deliveryAddressLabel.hidden = !needsAddress;
+      deliveryAddress.required = needsAddress;
+    });
+    orderForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(orderForm);
+      const entries = Object.values(cart);
+      if (!entries.length) {
+        orderModal.classList.remove("open");
+        showShareToast("Add at least one dish before placing an order.");
+        return;
+      }
+
+      const total = entries.reduce((sum, item) => sum + item.price * item.quantity, 0);
+      const itemLines = entries.map((item) => `${item.quantity} × ${item.name} — ₹${item.price * item.quantity}`);
+      const orderLines = [
+        "Hello Sulthan Hotel, I would like to place an order:",
+        "",
+        ...itemLines,
+        "",
+        `Total: ₹${total}`,
+        `Order type: ${data.get("orderType")}`,
+        `Name: ${String(data.get("name")).trim()}`,
+        `Customer phone: ${String(data.get("phone")).trim()}`
+      ];
+      if (data.get("orderType") === "Delivery") {
+        orderLines.push(`Delivery address: ${String(data.get("address")).trim()}`);
+        const landmark = String(data.get("landmark") || "").trim();
+        if (landmark) orderLines.push(`Landmark: ${landmark}`);
+        if (data.get("map")) orderLines.push(`Map: ${data.get("map")}`);
+      }
+      orderLines.push("", "— For the restaurant: open this link to Accept or Decline —", buildStaffLink({
+        k: "o", n: String(data.get("name")).trim(), p: String(data.get("phone")).trim(),
+        t: String(data.get("orderType")), a: String(data.get("address") || "").trim(),
+        l: String(data.get("landmark") || "").trim(), m: String(data.get("map") || ""),
+        i: entries.map((item) => [item.name, item.quantity, item.price]), s: total
+      }));
+
+      const message = orderLines.join("\n");
+      const whatsappNumber = "917448688384";
+      orderMessage.value = message;
+      const encodedMessage = encodeURIComponent(message);
+      const whatsappAppUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+      const whatsappWebUrl = `https://web.whatsapp.com/send?phone=${whatsappNumber}&text=${encodedMessage}`;
+      document.getElementById("open-order-whatsapp").href = whatsappAppUrl;
+      document.getElementById("open-order-whatsapp-web").href = whatsappWebUrl;
+      orderForm.hidden = true;
+      orderResult.hidden = false;
+      // Open WhatsApp straight away (the buttons above stay as a backup). No redirect, so the cart is never lost.
+      const popup = window.open(whatsappAppUrl, "_blank");
+      if (popup) popup.opener = null;
+    });
+    document.getElementById("copy-order-message").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(orderMessage.value);
+        showShareToast("Order message copied.");
+      } catch (error) {
+        orderMessage.focus();
+        orderMessage.select();
+        const copied = document.execCommand("copy");
+        showShareToast(copied ? "Order message copied." : "Select the order message and copy it manually.");
+      }
+    });
+    document.getElementById("edit-order-details").addEventListener("click", () => {
+      orderResult.hidden = true;
+      orderForm.hidden = false;
+    });
+
+    const reservationModal = document.getElementById("reservation-modal");
+    document.getElementById("reservation-button").addEventListener("click", () => reservationModal.classList.add("open"));
+    document.getElementById("hero-reservation").addEventListener("click", () => reservationModal.classList.add("open"));
+    document.getElementById("reservation-close").addEventListener("click", () => reservationModal.classList.remove("open"));
+    reservationModal.addEventListener("click", (event) => { if (event.target === reservationModal) reservationModal.classList.remove("open"); });
+    const detailModal = document.getElementById("detail-modal");
+    document.getElementById("detail-close").addEventListener("click", () => detailModal.classList.remove("open"));
+    detailModal.addEventListener("click", (event) => { if (event.target === detailModal) detailModal.classList.remove("open"); });
+    const today = new Date();
+    document.querySelector('input[name="date"]').min = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+    document.getElementById("reservation-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const guests = Number(data.get("guests"));
+      const message = [
+        "Hello Sulthan Hotel, I would like to reserve a table:",
+        "",
+        `Name: ${String(data.get("name")).trim()}`,
+        `Phone: ${String(data.get("phone")).trim()}`,
+        `Date: ${data.get("date")}`,
+        `Time: ${data.get("time")}`,
+        `Guests: ${guests}`,
+        "",
+        "",
+        "— For the restaurant: open this link to Accept or Decline —",
+        buildStaffLink({
+          k: "r", n: String(data.get("name")).trim(), p: String(data.get("phone")).trim(),
+          d: String(data.get("date")), tm: String(data.get("time")), g: guests
+        })
+      ].join("\n");
+      const url = `https://wa.me/917448688384?text=${encodeURIComponent(message)}`;
+      openWhatsApp(url);
+      showShareToast("Opening WhatsApp — press Send to request your table.");
+      event.currentTarget.reset();
+      reservationModal.classList.remove("open");
+    });
+
+    document.querySelectorAll('.star-picker input[name="rating"]').forEach((input) => {
+      input.addEventListener("change", () => {
+        document.querySelectorAll(".star-picker label").forEach((label) => {
+          label.classList.toggle("selected", Number(label.querySelector("input").value) <= Number(input.value));
+        });
+      });
+    });
+    document.getElementById("review-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      reviews.push({
+        name: String(data.get("name")).trim(),
+        rating: Number(data.get("rating")),
+        comment: String(data.get("comment")).trim()
+      });
+      localStorage.setItem(reviewsKey, JSON.stringify(reviews));
+      event.currentTarget.reset();
+      document.querySelectorAll(".star-picker label").forEach((label) => label.classList.remove("selected"));
+      renderReviews();
+    });
+
+    function openWhatsApp(url) {
+      const popup = window.open(url, "_blank");
+      if (popup) { popup.opener = null; return; }
+      window.location.href = url;
+    }
+
+    let toastTimer;
+    function showShareToast(message) {
+      const toast = document.getElementById("share-toast");
+      toast.textContent = message;
+      toast.classList.add("visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("visible"), 2400);
+    }
+
+    function normalizeChatText(value) {
+      return value.toLowerCase()
+        .replace(/\bporata\b|\bporatta\b|\bporotta\b/g, "parotta")
+        .replace(/\bbiriyani\b/g, "biryani")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+    }
+
+    function getChatResponse(question) {
+      const query = normalizeChatText(question);
+      const allDishes = menuData.flatMap(([category, names]) => names.map((name) => ({ category, name })));
+      const dishMatches = allDishes.filter(({ name }) => {
+        const normalizedName = normalizeChatText(name);
+        return query.includes(normalizedName);
+      }).sort((a, b) => b.name.length - a.name.length);
+      const dish = dishMatches[0];
+
+      if (/^(hi|hello|hey|good morning|good afternoon|good evening)\b/.test(query)) {
+        return { text: "Hello! I can help with menu items, prices, vegetarian options, ordering, table booking, or our location. What would you like to know?" };
+      }
+
+      if (dish) {
+        const available = availability[dish.name] !== false;
+        return {
+          text: `${dish.name} is ${available ? "available" : "currently marked sold out"}. It is ${isVeg(dish.name) ? "vegetarian" : "non-vegetarian"} and costs ₹${priceFor(dish.category, dish.name)}.`,
+          action: available ? null : { label: "Call restaurant", href: "tel:+917448688384" }
+        };
+      }
+
+      if (/\b(vegetarian|veg options|veg food|veg dishes)\b/.test(query)) {
+        const vegDishes = allDishes.filter(({ name }) => isVeg(name)).map(({ name }) => name);
+        return { text: `Our vegetarian dishes include: ${vegDishes.join(", ")}.` };
+      }
+
+      if (/\b(non veg|non vegetarian|nonveg|nonvegetarian)\b/.test(query)) {
+        const nonVegDishes = allDishes.filter(({ name }) => !isVeg(name)).map(({ name }) => name);
+        return { text: `Our non-vegetarian dishes include: ${nonVegDishes.join(", ")}.` };
+      }
+
+      const categoryMatch = menuData.find(([category]) => {
+        const keyword = normalizeChatText(category).replace("rice noodles", "rice");
+        return query.includes(keyword) || (category === "Dosa" && /\bdosa\b/.test(query)) ||
+          (category === "Parotta" && /\bparotta\b/.test(query)) ||
+          (category === "Rice & Noodles" && /\b(noodles|rice)\b/.test(query)) ||
+          (category === "Starters & Gravies" && /\b(starter|gravy|gravies)\b/.test(query));
+      });
+      if (categoryMatch) {
+        const [category, names] = categoryMatch;
+        const dishes = names.map((name) => `${name} (₹${priceFor(category, name)})`);
+        return { text: `${category} options: ${dishes.join(", ")}.` };
+      }
+
+      if (/\b(order|delivery|deliver|pickup|takeaway|take out)\b/.test(query)) {
+        return {
+          text: "To order, add dishes to your cart, open Cart, then choose Place Order on WhatsApp. If WhatsApp does not open, copy the order message or call us. Delivery availability and charges should be confirmed with the restaurant.",
+          action: { label: "Call restaurant", href: "tel:+917448688384" }
+        };
+      }
+
+      if (/\b(book|booking|reservation|reserve|table)\b/.test(query)) {
+        return { text: "You can request a table using the Table Booking button. Choose the date, time, and number of guests.", action: { label: "Open table booking", type: "booking" } };
+      }
+
+      if (/\b(location|address|where|directions|map)\b/.test(query)) {
+        return { text: "Sulthan Hotel is in BB Kulam, Madurai.", action: { label: "Open Google Maps", href: "https://www.google.com/maps/search/?api=1&query=BB+Kulam%2C+Madurai" } };
+      }
+
+      if (/\b(offer|offers|discount|special)\b/.test(query)) {
+        return { text: "The menu mentions an offer for orders of more than 3 food items. Please call the restaurant to confirm the offer details.", action: { label: "Call restaurant", href: "tel:+917448688384" } };
+      }
+
+      if (/\b(hours|opening|closing|open|closed|time)\b/.test(query)) {
+        return { text: "I don’t have the restaurant’s opening hours. Please call the restaurant to check.", action: { label: "Call restaurant", href: "tel:+917448688384" } };
+      }
+
+      if (/\b(phone|call|contact|number)\b/.test(query)) {
+        return { text: "You can call Sulthan Hotel at +91 74486 88384.", action: { label: "Call restaurant", href: "tel:+917448688384" } };
+      }
+
+      if (/\b(allergy|allergies|allergen|ingredients|spice level|spicy)\b/.test(query)) {
+        return { text: "I can’t confirm ingredients, allergens, or spice levels. Please check with restaurant staff before ordering.", action: { label: "Call restaurant", href: "tel:+917448688384" } };
+      }
+
+      if (/\b(menu|dishes|food|eat)\b/.test(query)) {
+        return { text: `Our menu categories are: ${menuData.map(([category]) => category).join(", ")}. Ask me about a dish for its price and availability.` };
+      }
+
+      return { text: "I can help with menu items, prices, vegetarian options, orders, table booking, offers, or location. For anything else, please contact the restaurant." };
+    }
+
+    const chatPanel = document.getElementById("chat-panel");
+    const chatToggle = document.getElementById("chat-toggle");
+    const chatMessages = document.getElementById("chat-messages");
+    const chatInput = document.getElementById("chat-input");
+    const chatForm = document.getElementById("chat-form");
+    let chatStarted = false;
+
+    function appendChatMessage(text, sender, action) {
+      const message = document.createElement("div");
+      message.className = `chat-message ${sender}`;
+      const paragraph = document.createElement("p");
+      paragraph.textContent = text;
+      message.appendChild(paragraph);
+      if (action?.type === "booking") {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "chat-action";
+        button.textContent = action.label;
+        button.addEventListener("click", () => {
+          chatPanel.hidden = true;
+          chatToggle.setAttribute("aria-expanded", "false");
+          document.getElementById("reservation-button").click();
+        });
+        message.appendChild(button);
+      } else if (action?.href) {
+        const link = document.createElement("a");
+        link.className = "chat-action";
+        link.href = action.href;
+        link.textContent = action.label;
+        if (action.href.startsWith("https:")) {
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+        }
+        message.appendChild(link);
+      }
+      chatMessages.appendChild(message);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function askChatbot(question) {
+      const trimmedQuestion = question.trim();
+      if (!trimmedQuestion) return;
+      appendChatMessage(trimmedQuestion, "user");
+      chatInput.value = "";
+      const response = getChatResponse(trimmedQuestion);
+      appendChatMessage(response.text, "assistant", response.action);
+    }
+
+    chatToggle.addEventListener("click", () => {
+      chatPanel.hidden = !chatPanel.hidden;
+      const isOpen = !chatPanel.hidden;
+      chatToggle.setAttribute("aria-expanded", String(isOpen));
+      if (isOpen) {
+        if (!chatStarted) {
+          appendChatMessage("Hi! Ask me about our menu, prices, orders, table booking, or location.", "assistant");
+          chatStarted = true;
+        }
+        chatInput.focus();
+      }
+    });
+    document.getElementById("chat-close").addEventListener("click", () => {
+      chatPanel.hidden = true;
+      chatToggle.setAttribute("aria-expanded", "false");
+      chatToggle.focus();
+    });
+    chatForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      askChatbot(chatInput.value);
+    });
+    document.querySelectorAll("[data-chat-question]").forEach((button) => {
+      button.addEventListener("click", () => askChatbot(button.dataset.chatQuestion));
+    });
+
+    document.getElementById("share-button").addEventListener("click", async () => {
+      const shareData = {
+        title: "Sulthan Hotel Menu",
+        text: "Check out the menu at Sulthan Hotel, BB Kulam, Madurai.",
+        url: window.location.href
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          showShareToast("Menu shared.");
+          return;
+        } catch (error) {
+          if (error.name === "AbortError") return;
+        }
+      }
+      const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(`${shareData.text} ${shareData.url}`)}`;
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    });
+
+    // ---- Restaurant Accept / Decline ----
+    const staffModal = document.getElementById("staff-modal");
+    const staffBody = document.getElementById("staff-body");
+    const RESTAURANT_PHONE = "917448688384";
+
+    function toB64Url(text) {
+      const bytes = new TextEncoder().encode(text);
+      let binary = "";
+      bytes.forEach((b) => { binary += String.fromCharCode(b); });
+      return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    }
+    function fromB64Url(value) {
+      const padded = value.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(value.length / 4) * 4, "=");
+      const binary = atob(padded);
+      return new TextDecoder().decode(Uint8Array.from(binary, (c) => c.charCodeAt(0)));
+    }
+    function buildStaffLink(payload) {
+      return `${window.location.href.split("#")[0]}#request=${toB64Url(JSON.stringify(payload))}`;
+    }
+    function customerWhatsAppUrl(phone, message) {
+      let digits = String(phone).replace(/\D/g, "").replace(/^0+/, "");
+      if (digits.length === 10) digits = `91${digits}`;
+      return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+    }
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+    function lineRow(label, value, extraClass) {
+      const row = el("div", `row${extraClass ? " " + extraClass : ""}`);
+      row.append(el("span", "", label), el("span", "", value));
+      return row;
+    }
+    function selectField(label, options) {
+      const wrap = el("label", "staff-field", label);
+      const select = document.createElement("select");
+      options.forEach((text) => select.appendChild(new Option(text, text)));
+      wrap.appendChild(select);
+      return { wrap, select };
+    }
+    function showStaffRequest(request) {
+      const clean = (value, max = 120) => String(value ?? "").slice(0, max);
+      const isOrder = request.k === "o";
+      const name = clean(request.n, 40);
+      const phone = clean(request.p, 20);
+      staffBody.replaceChildren();
+      document.getElementById("staff-title").textContent = isOrder ? "New Order" : "New Table Request";
+      staffBody.appendChild(el("span", "staff-badge", isOrder ? "ORDER" : "TABLE BOOKING"));
+
+      const lines = el("div", "staff-lines");
+      lines.append(lineRow("Customer", name), lineRow("Phone", phone));
+      let acceptOptions;
+      let declineOptions;
+      let acceptMessage;
+      let declineMessage;
+
+      if (isOrder) {
+        const items = Array.isArray(request.i) ? request.i.slice(0, 60) : [];
+        items.forEach(([itemName, qty, price]) => {
+          lines.appendChild(lineRow(`${Number(qty) || 0} × ${clean(itemName, 60)}`, `₹${(Number(qty) || 0) * (Number(price) || 0)}`));
+        });
+        const total = items.reduce((sum, [, qty, price]) => sum + (Number(qty) || 0) * (Number(price) || 0), 0);
+        lines.appendChild(lineRow("Total", `₹${total}`, "total"));
+        lines.appendChild(lineRow("Type", clean(request.t, 12)));
+        if (request.t === "Delivery") {
+          lines.appendChild(lineRow("Address", clean(request.a, 160)));
+          if (request.l) lines.appendChild(lineRow("Landmark", clean(request.l, 80)));
+          if (/^https:\/\/maps\.google\.com\/\?q=-?\d+\.\d+,-?\d+\.\d+$/.test(request.m || "")) {
+            const mapRow = el("div", "row");
+            const mapLink = el("a", "", "Open map ↗");
+            mapLink.href = request.m; mapLink.target = "_blank"; mapLink.rel = "noopener noreferrer";
+            mapRow.append(el("span", "", "Location"), mapLink);
+            lines.appendChild(mapRow);
+          }
+        }
+        const delivering = request.t === "Delivery";
+        acceptOptions = selectField(delivering ? "Delivered in" : "Ready in", delivering ? ["30 minutes", "45 minutes", "1 hour", "1 hour 15 minutes"] : ["15 minutes", "20 minutes", "30 minutes", "45 minutes", "1 hour"]);
+        declineOptions = selectField("Reason", ["Some items are unavailable", "We are very busy right now", "Outside our delivery area", "We are closed"]);
+        acceptMessage = () => `Hello ${name}, your order at Sulthan Hotel is ACCEPTED ✅\nTotal: ₹${total} (${clean(request.t, 12)})\n${delivering ? "It will reach you" : "It will be ready"} in about ${acceptOptions.select.value}.\nThank you!`;
+        declineMessage = () => `Hello ${name}, sorry — we can't take your order right now ❌\nReason: ${declineOptions.select.value}.\nPlease call +91 74486 88384 or try again later.`;
+      } else {
+        lines.append(
+          lineRow("Date", clean(request.d, 12)),
+          lineRow("Time", clean(request.tm, 8)),
+          lineRow("Guests", String(Number(request.g) || 1))
+        );
+        acceptOptions = selectField("Note to guest", ["Your table will be held for 15 minutes", "Please arrive 10 minutes early", "No special note"]);
+        declineOptions = selectField("Reason", ["No tables free at that time", "We are closed at that time", "Please suggest another time"]);
+        acceptMessage = () => `Hello ${name}, your table for ${Number(request.g) || 1} on ${clean(request.d, 12)} at ${clean(request.tm, 8)} at Sulthan Hotel is CONFIRMED ✅\n${acceptOptions.select.value === "No special note" ? "" : acceptOptions.select.value + ".\n"}See you soon!`;
+        declineMessage = () => `Hello ${name}, sorry — we can't confirm your table request ❌\nReason: ${declineOptions.select.value}.\nPlease call +91 74486 88384 to arrange another time.`;
+      }
+
+      const actions = el("div", "staff-actions");
+      const accept = el("button", "primary-button staff-accept", "✓ Accept");
+      accept.type = "button";
+      const decline = el("button", "outline-button staff-decline", "✕ Decline");
+      decline.type = "button";
+      const send = (message) => {
+        openWhatsApp(customerWhatsAppUrl(phone, message));
+        showShareToast("Opening WhatsApp — press Send to notify the customer.");
+      };
+      accept.addEventListener("click", () => send(acceptMessage()));
+      decline.addEventListener("click", () => send(declineMessage()));
+      actions.append(accept, decline);
+
+      const acceptField = acceptOptions.wrap;
+      const declineField = declineOptions.wrap;
+      const hint = el("p", "order-help", "Choosing Accept or Decline opens WhatsApp with a ready reply to the customer. Press Send there to notify them.");
+      staffBody.append(lines, acceptField, declineField, actions, hint);
+      staffModal.classList.add("open");
+    }
+    function openStaffFromHash() {
+      const match = window.location.hash.match(/^#request=([A-Za-z0-9_-]+)$/);
+      if (!match) return;
+      try {
+        const request = JSON.parse(fromB64Url(match[1]));
+        if (request && (request.k === "o" || request.k === "r")) showStaffRequest(request);
+      } catch (error) {
+        showShareToast("This order link looks incomplete. Please ask the customer to send it again.");
+      }
+    }
+    function fillSavedContact() {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem("sulthanContact") || "{}"); } catch (error) { saved = {}; }
+      document.querySelectorAll("#order-form, #reservation-form").forEach((form) => {
+        ["name", "phone", "address", "landmark"].forEach((field) => {
+          if (saved[field] && form.elements[field]) form.elements[field].value = saved[field];
+        });
+      });
+    }
+    fillSavedContact();
+    document.querySelectorAll("#order-form, #reservation-form").forEach((form) => {
+      form.addEventListener("submit", () => {
+        try {
+          const previous = JSON.parse(localStorage.getItem("sulthanContact") || "{}");
+          const next = { ...previous, name: form.elements.name.value.trim(), phone: form.elements.phone.value.trim() };
+          if (form.elements.address && form.elements.orderType.value === "Delivery") {
+            next.address = form.elements.address.value.trim();
+            next.landmark = form.elements.landmark.value.trim();
+          }
+          localStorage.setItem("sulthanContact", JSON.stringify(next));
+        } catch (error) { /* storage unavailable */ }
+      }, true);
+    });
+    document.getElementById("share-location").addEventListener("click", () => {
+      const status = document.getElementById("location-status");
+      if (!navigator.geolocation) { status.textContent = "Location isn’t available on this device. Please type your address."; return; }
+      status.textContent = "Finding your location…";
+      navigator.geolocation.getCurrentPosition((position) => {
+        const { latitude, longitude } = position.coords;
+        orderForm.elements.map.value = `https://maps.google.com/?q=${latitude.toFixed(6)},${longitude.toFixed(6)}`;
+        status.textContent = "📍 Location added. The restaurant can open it on the map.";
+      }, () => { status.textContent = "Couldn’t get your location. Please type your address."; }, { enableHighAccuracy: true, timeout: 10000 });
+    });
+    document.getElementById("cart-bar").addEventListener("click", () => document.getElementById("cart-button").click());
+    document.getElementById("staff-close").addEventListener("click", () => staffModal.classList.remove("open"));
+    staffModal.addEventListener("click", (event) => { if (event.target === staffModal) staffModal.classList.remove("open"); });
+    window.addEventListener("hashchange", openStaffFromHash);
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      closeCart();
+      [orderModal, reservationModal, detailModal, staffModal].forEach((modal) => modal.classList.remove("open"));
+      if (!chatPanel.hidden) {
+        chatPanel.hidden = true;
+        chatToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    updateSoldOutToggle();
+    renderMenu();
+    renderCart();
+    renderReviews();
+    openStaffFromHash();
+  </script>
+</body>
+</html>
